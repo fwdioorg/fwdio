@@ -35,6 +35,9 @@ Live at [fwdio.org](https://fwdio.org).
   tells you honestly when a markdown file isn't the answer, and builds a new kit
   for your situation that you can keep and pass on.
 
+How the kits are tested, what we found and what we haven't checked yet:
+[`TESTING.md`](TESTING.md).
+
 ## Norms
 
 - **Curation over volume.** Five great kits beat fifty.
