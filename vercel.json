@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/policy-eval-kit.md", "destination": "/the-receipts.md", "permanent": false }
+  ]
+}
