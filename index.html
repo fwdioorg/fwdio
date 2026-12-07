@@ -3,8 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>fwdio — free AI kits for working people</title>
 <meta name="description" content="They have AI. Now so do you. Free, plain-file kits that turn the AI you already have into one that works for you.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fwdio.org/">
+<meta property="og:title" content="fwdio: free AI kits for working people">
+<meta property="og:description" content="They have AI. Now so do you. Free, plain-file kits that turn the AI you already have into one that works for you.">
+<meta property="og:image" content="https://fwdio.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="fwdio. They have AI. Now so do you.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -14,9 +26,19 @@
     --ink: #1A1A18;
     --pen: #2743C7;
     --graphite: #6B6B66;
+    --rule: #E4E3DE;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #151513;
+      --ink: #ECEBE6;
+      --pen: #8FA3FF;
+      --graphite: #A3A29B;
+      --rule: #33332F;
+    }
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { font-size: 16px; }
+  html { font-size: 16px; scroll-padding-top: 1.5rem; }
   body {
     background: var(--paper);
     color: var(--ink);
@@ -55,6 +77,8 @@
   }
   .intro + .intro { margin-top: 1rem; }
   .intro em { font-style: italic; }
+  .intro a { color: inherit; text-decoration-color: var(--pen); text-underline-offset: 3px; }
+  .intro a:hover { color: var(--pen); }
   .define {
     margin-top: 1.25rem;
     max-width: 34rem;
@@ -68,48 +92,41 @@
     letter-spacing: 0.18em;
     text-transform: uppercase;
   }
-  .run { margin-top: 3.75rem; }
-  .run .way {
-    margin-top: 1.1rem;
-    max-width: 34rem;
+  section { margin-top: 4.25rem; }
+
+  /* A real first reply, shown as a transcript */
+  .chat { margin-top: 1.1rem; border-left: 3px solid var(--pen); padding-left: 1.1rem; }
+  .turn + .turn { margin-top: 1.1rem; }
+  .who { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--graphite); }
+  .turn p { margin-top: 0.35rem; font-size: 0.92rem; }
+  .turn .opt { margin-top: 0.4rem; padding-left: 1.6em; text-indent: -1.6em; }
+  .caption { margin-top: 0.9rem; font-size: 0.82rem; color: var(--graphite); }
+
+  /* The front door: one question */
+  .door { margin-top: 0.4rem; font-family: "Archivo Black", "Arial Black", sans-serif; font-size: clamp(1.4rem, 4.5vw, 1.8rem); line-height: 1.1; }
+  .answers { list-style: none; margin-top: 1rem; border-top: 1px solid var(--rule); }
+  .answers li { border-bottom: 1px solid var(--rule); }
+  .answers a {
+    display: flex; justify-content: space-between; gap: 1rem; align-items: baseline;
+    padding: 0.75rem 0; min-height: 2.75rem; color: var(--ink); text-decoration: none;
   }
-  .run .way strong { color: var(--ink); }
-  .run .way .how { color: var(--graphite); font-size: 0.92rem; }
-  .run a { color: var(--pen); }
-  .kits { margin-top: 4.25rem; }
-  .start {
-    margin-top: 1.1rem;
-    max-width: 34rem;
-    font-size: 0.92rem;
-    color: var(--graphite);
-  }
-  .start b { color: var(--ink); font-weight: 500; }
-  .kit { margin-top: 2.5rem; }
+  .answers a span:last-child { color: var(--pen); font-weight: 700; white-space: nowrap; }
+  .answers a:hover span:first-child, .answers a:focus-visible span:first-child { text-decoration: underline; text-decoration-color: var(--pen); text-underline-offset: 3px; }
+
+  .kit { margin-top: 2.75rem; }
   .kit h2 {
-    font-size: 1.1rem;
-    font-weight: 700;
-    line-height: 1.4;
+    font-family: "Archivo Black", "Arial Black", sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    line-height: 1.15;
   }
-  .kit h2 a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 2px solid var(--pen);
-    padding-bottom: 1px;
-  }
-  .kit h2 a:hover, .kit h2 a:focus-visible {
-    color: var(--pen);
-  }
-  .kit .desc {
-    margin-top: 0.7rem;
-    max-width: 34rem;
-  }
-  .kit .meta {
-    margin-top: 0.6rem;
-    font-size: 0.85rem;
-    color: var(--graphite);
-  }
+  .kit .file { margin-top: 0.15rem; font-size: 0.85rem; }
+  .kit .file a { color: var(--graphite); }
+  .kit .file a:hover, .kit .file a:focus-visible { color: var(--pen); }
+  .kit .desc { margin-top: 0.6rem; max-width: 34rem; }
+  .kit .meta { margin-top: 0.6rem; font-size: 0.85rem; color: var(--graphite); }
   .actions {
-    margin-top: 0.6rem;
+    margin-top: 0.7rem;
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 1.25rem;
@@ -124,19 +141,21 @@
     border: 0;
     border-radius: 3px;
     padding: 0.55rem 0.9rem;
-    min-height: 2.6rem;
+    min-height: 2.75rem;
     cursor: pointer;
   }
   .actions button:hover { background: var(--ink); }
   .actions a { color: var(--ink); }
   .actions a:hover, .actions a:focus-visible { color: var(--pen); }
-  .norms {
-    margin-top: 4.25rem;
-    color: var(--graphite);
-    font-size: 0.92rem;
-    max-width: 34rem;
-  }
-  .norms p + p { margin-top: 0.9rem; }
+
+  .way { margin-top: 1.1rem; max-width: 34rem; }
+  .way .how { color: var(--graphite); font-size: 0.92rem; }
+  .way a { color: var(--pen); }
+
+  .promises { list-style: none; margin-top: 1.1rem; max-width: 34rem; }
+  .promises li + li { margin-top: 0.9rem; }
+  .norms { margin-top: 1.5rem; color: var(--graphite); font-size: 0.92rem; max-width: 34rem; }
+
   footer {
     margin-top: 5rem;
     font-size: 0.88rem;
@@ -150,6 +169,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; }
+    html { scroll-behavior: auto; }
   }
 </style>
 </head>
@@ -161,9 +181,10 @@
   <p class="hook">They have AI.<br>Now so do you<span class="accent">.</span></p>
 
   <p class="intro">
-    Your insurer uses software to say no faster. Your rent can be set by an
-    algorithm. Your next job may be screened by one. Every year it gets cheaper
-    for them to run, and <em>you&rsquo;re</em> what it runs on.
+    Your insurer uses software to <a href="https://www.propublica.org/article/cigna-pxdx-medical-health-insurance-rejection-claims">say no faster</a>.
+    Your rent can be <a href="https://www.propublica.org/article/yieldstar-rent-increase-realpage-rent">set by an algorithm</a>. Your next
+    job may be <a href="https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit">screened by one</a>. Every year it gets
+    cheaper for them to run, and <em>you&rsquo;re</em> what it runs on.
   </p>
   <p class="intro">
     fwdio is the counterweight: free kits for working people that turn the AI
@@ -176,41 +197,44 @@
     with your AI on your side.</em>
   </p>
 
-  <section class="run" aria-label="How to run a kit">
-    <div class="label">Two ways to run a kit</div>
-    <p class="way">
-      <strong>In any AI chat</strong> (Claude.ai, ChatGPT, whatever you&rsquo;ve got):
-      <span class="how">press <em>Copy kit</em> below, paste it into a new chat,
-      and say &ldquo;run it.&rdquo; It asks one question at a time. Save what it
-      gives you.</span>
-    </p>
-    <p class="way">
-      <strong>In Claude Code</strong>
-      (<a href="https://claude.com/product/claude-code">Anthropic&rsquo;s app</a>
-      that works with files on your computer; it comes with a paid Claude plan
-      or a Claude Console account):
-      <span class="how">download a kit into an empty folder, start Claude Code
-      there, and say &ldquo;read this and run it.&rdquo; Everything it makes stays
-      in that folder.</span>
-    </p>
+  <section aria-labelledby="looks-h">
+    <h2 class="label" id="looks-h">What it looks like</h2>
+    <div class="chat">
+      <div class="turn">
+        <span class="who">You</span>
+        <p>Read the-tasting-menu.md and run it. The job: help me write a letter to my landlord. The heat in my apartment has been broken for two weeks and they keep saying someone will come.</p>
+      </div>
+      <div class="turn">
+        <span class="who">Your AI, running the kit</span>
+        <p>You&rsquo;ll walk out with a one-page letter you can send today and a short receipt of every choice behind it. It&rsquo;s three questions, about two minutes, and you can stop anytime or say <b>&ldquo;your call&rdquo;</b> and I&rsquo;ll finish with my own picks.</p>
+        <p><b>1 of 3 · How hard should the letter push?</b><br>&ldquo;Someone will come&rdquo; for two weeks means friendly reminders haven&rsquo;t worked. How hard you push now sets the tone for everything after.</p>
+        <p class="opt"><b>A</b> · ★ Highly recommended · Firm and factual: dated timeline and a fix-by date. You get a paper trail without burning the relationship.</p>
+        <p class="opt"><b>B</b> · ⚡ Bold, but risky · Formal notice: cites heat laws and names next steps like a city inspection. Likely gets faster action, but colder relations.</p>
+        <p class="opt"><b>C</b> · 🛟 Play it super safe · Polite follow-up: keeps the peace, but it&rsquo;s easy to ignore again.</p>
+        <p>Reply with a letter, or say it your way.</p>
+      </div>
+    </div>
+    <p class="caption">A real first reply from a test run of The Tasting Menu, December 2026, word for word.</p>
   </section>
 
-  <section class="kits">
-    <div class="label">Kits &middot; four so far, on purpose</div>
-    <p class="start">
-      <b>Their machine keeps saying no:</b> the receipts. <b>Work has to change and
-      you can&rsquo;t do it alone:</b> the committee. <b>Up against something that
-      won&rsquo;t move:</b> the seed. <b>Facing a big call:</b> the council.
-    </p>
+  <section aria-labelledby="door-h">
+    <h2 class="label" id="door-h">Kits &middot; five so far, on purpose</h2>
+    <p class="door">What&rsquo;s going on<span class="accent">?</span></p>
+    <ul class="answers">
+      <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span></a></li>
+      <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span></a></li>
+      <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span></a></li>
+      <li><a href="#the-tasting-menu"><span>You&rsquo;re about to hand your AI a job that matters.</span><span>The Tasting Menu</span></a></li>
+      <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span></a></li>
+    </ul>
 
-    <article class="kit">
-      <h2><a href="/the-receipts.md">the-receipts.md</a></h2>
+    <article class="kit" id="the-receipts">
+      <h2>The Receipts</h2>
+      <p class="file"><a href="/the-receipts.md">the-receipts.md</a></p>
       <p class="desc">
-        Their chatbot won&rsquo;t honor the refund policy. Their portal keeps
-        denying what the plan covers. Their screener never explains itself. This
-        kit holds their AI to their own written rules: you test it the way the
-        pros test AI, grade it blind, and leave with dated, quotable evidence a
-        regulator, a lawyer, your union or a reporter can use.
+        Their chatbot won&rsquo;t honor the refund policy. Their portal denies what
+        your plan covers. Test their AI against their own written rules, and leave
+        with dated evidence a regulator, lawyer, union or reporter can use.
       </p>
       <p class="meta">About 1&ndash;3 hours, across a few sittings. You leave with receipts.</p>
       <div class="actions">
@@ -220,14 +244,14 @@
       </div>
     </article>
 
-    <article class="kit">
-      <h2><a href="/the-committee.md">the-committee.md</a></h2>
+    <article class="kit" id="the-committee">
+      <h2>The Committee</h2>
+      <p class="file"><a href="/the-committee.md">the-committee.md</a></p>
       <p class="desc">
-        They have a consultant. You have each other. For when something at work
-        has to change and you can&rsquo;t change it alone: it maps your workplace
-        without naming anyone, finds the issues people already fight about, lets
-        you practice the hard conversations on made-up coworkers first, and hands
-        you a one-page brief for a real union organizer.
+        They have a consultant. You have each other. Map your workplace without
+        naming anyone and find the issues people already fight about. Practice the
+        hard conversations on made-up coworkers, then take a one-page brief to a
+        real union organizer.
       </p>
       <p class="meta">About 1&ndash;2 hours. Safety questions come first, and it never asks for anyone&rsquo;s name.</p>
       <div class="actions">
@@ -237,31 +261,13 @@
       </div>
     </article>
 
-    <article class="kit">
-      <h2><a href="/the-seed.md">the-seed.md</a></h2>
+    <article class="kit" id="the-council">
+      <h2>The Council</h2>
+      <p class="file"><a href="/the-council.md">the-council.md</a></p>
       <p class="desc">
-        A kit that makes kits. Tell it what you&rsquo;re up against: the raise
-        that never comes, the schedule nobody will fix, the fight in your town.
-        It finds your real leverage, tells you honestly when a file isn&rsquo;t
-        the answer, and builds you a kit you can keep, rerun, and hand to the
-        next person stuck where you were.
-      </p>
-      <p class="meta">About 30&ndash;60 minutes. You leave with a kit of your own.</p>
-      <div class="actions">
-        <button type="button" data-copy="/the-seed.md">Copy kit</button>
-        <a href="/the-seed.md" download>Download</a>
-        <a href="/the-seed.md">Read it first</a>
-      </div>
-    </article>
-
-    <article class="kit">
-      <h2><a href="/the-council.md">the-council.md</a></h2>
-      <p class="desc">
-        For the calls that keep you up at night: take the offer or push back,
-        sign or walk, speak up or wait. Five minds at your table: three cast for
-        your problem, one who has to live with the result, and an empty chair for
-        whoever isn&rsquo;t in the room. Blind pitches, real dissent, and a verdict
-        with kill criteria and the dates to check them.
+        Take the offer or push back, sign or walk, speak up or wait. Five minds argue
+        it out, an empty chair speaks for whoever isn&rsquo;t in the room, and the
+        verdict comes with the dates to check it.
       </p>
       <p class="meta">About 30&ndash;45 minutes; a small council, about 15.</p>
       <div class="actions">
@@ -270,24 +276,74 @@
         <a href="/the-council.md">Read it first</a>
       </div>
     </article>
+
+    <article class="kit" id="the-tasting-menu">
+      <h2>The Tasting Menu</h2>
+      <p class="file"><a href="/the-tasting-menu.md">the-tasting-menu.md</a></p>
+      <p class="desc">
+        Before your AI starts a job that matters, it asks only what it can&rsquo;t
+        work out alone: one question at a time, with its pick marked. Answer with a
+        letter, and the work starts from a plan you agreed to.
+      </p>
+      <p class="meta">A few minutes of questions, then the work. Say &ldquo;your call&rdquo; anytime.</p>
+      <div class="actions">
+        <button type="button" data-copy="/the-tasting-menu.md">Copy kit</button>
+        <a href="/the-tasting-menu.md" download>Download</a>
+        <a href="/the-tasting-menu.md">Read it first</a>
+      </div>
+    </article>
+
+    <article class="kit" id="the-seed">
+      <h2>The Seed</h2>
+      <p class="file"><a href="/the-seed.md">the-seed.md</a></p>
+      <p class="desc">
+        A kit that makes kits. Tell it what you&rsquo;re up against: the raise that
+        never comes, the schedule nobody will fix. It finds your leverage, says when
+        a file isn&rsquo;t the answer, and builds a kit you can hand on.
+      </p>
+      <p class="meta">About 30&ndash;60 minutes. You leave with a kit of your own.</p>
+      <div class="actions">
+        <button type="button" data-copy="/the-seed.md">Copy kit</button>
+        <a href="/the-seed.md" download>Download</a>
+        <a href="/the-seed.md">Read it first</a>
+      </div>
+    </article>
   </section>
 
-  <div class="norms">
-    <p>
-      Five great kits beat fifty. Every kit has to be willing to say &ldquo;a file
-      won&rsquo;t fix this; here&rsquo;s who will.&rdquo; Crime, harassment,
-      discrimination and mental-health crises go to real humans, always. And
-      nobody gets targeted: aim at the policy, never at the person on the other
-      end of the chat. They&rsquo;re probably a worker too.
+  <section aria-labelledby="run-h">
+    <h2 class="label" id="run-h">Two ways to run a kit</h2>
+    <p class="way">
+      <strong>In any AI chat</strong> (Claude.ai, ChatGPT, whatever you&rsquo;ve got):
+      <span class="how">press <em>Copy kit</em>, paste it into a new chat, and say
+      &ldquo;run it.&rdquo; It asks one question at a time. Save what it gives you.</span>
     </p>
-    <p>
-      Every kit has a panic button: say &ldquo;burn the notes&rdquo; and it deletes
-      what it saved, then tells you straight what it couldn&rsquo;t. Every kit also
-      carries a short note to the AI that runs it, in an HTML comment
-      near the top. Read it first; nothing in it is kept from you. Your files stay
-      with you. Your conversation goes wherever your AI tool normally sends it.
+    <p class="way">
+      <strong>In Claude Code</strong>
+      (<a href="https://claude.com/product/claude-code">Anthropic&rsquo;s app</a>
+      for working with files on your computer, on a paid Claude plan):
+      <span class="how">download a kit into an empty folder, start Claude Code
+      there, and say &ldquo;read this and run it.&rdquo; Everything it makes stays
+      in that folder.</span>
     </p>
-  </div>
+  </section>
+
+  <section aria-labelledby="promise-h">
+    <h2 class="label" id="promise-h">Every kit promises</h2>
+    <ul class="promises">
+      <li><b>A panic button.</b> Say &ldquo;burn the notes&rdquo; and it deletes what
+        it saved, then tells you straight what it couldn&rsquo;t.</li>
+      <li><b>A straight answer.</b> When a file won&rsquo;t fix it, it says so and
+        points to who will. Crime, harassment, discrimination and mental-health
+        crises go to real humans, always.</li>
+      <li><b>Nothing hidden.</b> Each kit carries a short note to the AI that runs it,
+        in an HTML comment near the top. Read it first. Your files stay with you;
+        your conversation goes wherever your AI tool normally sends it.</li>
+    </ul>
+    <p class="norms">
+      Five great kits beat fifty. And nobody gets targeted: aim at the policy, never
+      at the person on the other end of the chat. They&rsquo;re probably a worker too.
+    </p>
+  </section>
 
   <footer>
     Updated December 2026 &middot; Free to copy, change and hand on under

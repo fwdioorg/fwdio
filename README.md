@@ -24,12 +24,16 @@ Live at [fwdio.org](https://fwdio.org).
   change and you can't change it alone. Safety first, a map of the workplace with
   no names, the issues people already fight about, practice conversations with
   made-up coworkers, and a one-page brief for a real union organizer.
-- [`the-seed.md`](the-seed.md) — a kit that makes kits. Finds your real leverage,
-  tells you honestly when a markdown file isn't the answer, and builds a new kit
-  for your situation that you can keep and pass on.
 - [`the-council.md`](the-council.md) — five minds around your hardest decision:
   blind pitches, real dissent, an empty chair for whoever isn't in the room, and a
   verdict with kill criteria and a minority report.
+- [`the-tasting-menu.md`](the-tasting-menu.md) — for when you're about to hand
+  your AI a job that matters. It asks only what it can't work out alone, one
+  question at a time with its pick marked, and shows you a receipt of every
+  decision before any work starts.
+- [`the-seed.md`](the-seed.md) — a kit that makes kits. Finds your real leverage,
+  tells you honestly when a markdown file isn't the answer, and builds a new kit
+  for your situation that you can keep and pass on.
 
 ## Norms
 
