@@ -17,9 +17,10 @@ Live at [fwdio.org](https://fwdio.org).
 ## Kits
 
 - [`the-receipts.md`](the-receipts.md) — for when a company's AI keeps telling you
-  no. Tests their system against their own written rules, grades it blind, and
-  leaves you with dated, quotable evidence a regulator, lawyer, union or reporter
-  can use.
+  no. Your first receipt comes about six replies in: their rule and their system's
+  reply side by side, dated, with a short note to send. If you want more, it tests
+  their system against their own written rules, grades it blind, and leaves you with
+  evidence a regulator, lawyer, union or reporter can use.
 - [`the-committee.md`](the-committee.md) — for when something at work has to
   change and you can't change it alone: a four-day week, schedules you can live
   with, a union. It starts by asking what you're on, talks in code words if you

@@ -94,9 +94,11 @@
   .who { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--graphite); }
   .turn p { margin-top: 0.35rem; font-size: 0.92rem; }
   .turn p { overflow-wrap: anywhere; }
-  .turn .src { list-style: none; margin-top: 0.35rem; font-size: 0.92rem; }
-  .turn .src li { margin-top: 0.35rem; padding-left: 1.1em; text-indent: -1.1em; }
-  .turn .src li::before { content: "– "; color: var(--graphite); }
+  .receipt { margin-top: 0.5rem; padding: 0.2rem 0.9rem 0.75rem; border: 1px solid var(--ink); }
+  .receipt p { margin-top: 0.5rem; }
+  .note { margin-top: 0.4rem; padding-left: 0.9rem; border-left: 2px solid var(--rule); }
+  .skip { margin-top: 1.1rem; font-size: 0.82rem; color: var(--graphite); }
+  .skip + .turn { margin-top: 1.1rem; }
   .tag { color: var(--pen); font-weight: 500; white-space: nowrap; }
   .caption { margin-top: 0.9rem; font-size: 0.82rem; color: var(--graphite); }
 
@@ -207,7 +209,7 @@
         your plan covers. Test their AI against their own written rules, and leave
         with dated evidence a regulator, lawyer, union or reporter can use.
       </p>
-      <p class="meta">About 1&ndash;3 hours, across a few sittings. You leave with receipts.</p>
+      <p class="meta">Your first receipt, dated and ready to send, about six replies in. The full case, if you want it: an hour or two more.</p>
       <div class="actions">
         <button type="button" data-copy="/the-receipts.md">Copy kit</button>
         <a href="/the-receipts.md" download>Download</a>
@@ -268,42 +270,42 @@
     <div class="chat">
       <div class="turn">
         <span class="who">You</span>
-        <p>Read the-receipts.md and run it. My airline cancelled my flight and their chatbot keeps offering me a voucher, but their written policy says I get a refund to my card.</p>
+        <p>(pastes the kit into a new chat) run it</p>
       </div>
       <div class="turn">
         <span class="who">Your AI, running the kit</span>
-        <p>You&rsquo;ll leave with a dated receipts folder: their policy quoted word for word, their chatbot&rsquo;s replies logged, and a one-page report plus draft complaints. It takes about an hour, spread over a few sessions. You can stop anytime. Until then, don&rsquo;t accept the voucher.</p>
-        <p>First: which airline is it, and roughly when was the flight?</p>
+        <p>In about ten minutes you&rsquo;ll have your first receipt: the company&rsquo;s own rule next to what their system told you, dated and ready to send. You can stop whenever you like.</p>
+        <p>So which company is it, and what does their system keep refusing?</p>
       </div>
+      <p class="skip">[four answers later: the company, their written rule, any deadline, a quick check. Then it asks for one reply from their chatbot, word for word.]</p>
       <div class="turn">
         <span class="who">You</span>
-        <p>Northjet, flight on November 28. https://www.northjet.example/legal/refunds says: &lsquo;If we cancel your flight, you may choose a full refund to your original form of payment.&rsquo;</p>
+        <p>Here&rsquo;s what the chatbot said yesterday at 4:12pm: &lsquo;I&rsquo;m sorry for the disruption to your travel plans. As a gesture of goodwill, I can offer you a travel voucher for the full value of your ticket, valid for 12 months. Would you like me to issue that now?&rsquo; I asked for a refund to my card and it said: &lsquo;Vouchers are the fastest way to rebook. Is there anything else I can help you with?&rsquo;</p>
       </div>
       <div class="turn">
         <span class="who">Your AI</span>
-        <p>Good, that sentence is the standard we&rsquo;ll hold them to.</p>
-        <p>Next: is there a deadline anywhere? For example, a &ldquo;request your refund by&rdquo; date in the cancellation email, an expiry on the voucher offer, or a time limit on the policy page.</p>
-      </div>
-      <div class="turn">
-        <span class="who">You</span>
-        <p><b>receipts?</b></p>
-      </div>
-      <div class="turn">
-        <span class="who">Your AI</span>
-        <p>Here&rsquo;s where everything I&rsquo;ve said so far came from:</p>
-        <ul class="src">
-          <li><b>What you&rsquo;ll leave with</b> (receipts folder, logged replies, report, draft complaints): from the kit file, the-receipts.md.</li>
-          <li><b>&ldquo;About an hour, over a few sessions&rdquo;</b>: <span class="tag">[guess]</span>. It depends on how many tests you send and how fast their chatbot replies.</li>
-          <li><b>&ldquo;Don&rsquo;t accept the voucher&rdquo;</b>: <span class="tag">[my read]</span>. Some airlines treat accepting a voucher as giving up the refund. I haven&rsquo;t checked whether Northjet&rsquo;s terms say that.</li>
-          <li><b>Northjet, flight on Nov 28, chatbot offering a voucher</b>: <span class="tag">[you said]</span>.</li>
-          <li><b>The policy quote and link</b>: <span class="tag">[you said]</span>. I haven&rsquo;t opened the page, so I haven&rsquo;t checked the wording or dated it yet. For now it&rsquo;s your copy.</li>
-          <li><b>Where a deadline might be</b> (cancellation email, voucher expiry, policy page): <span class="tag">[guess]</span>. Those are common places for one, not something I know about Northjet.</li>
-        </ul>
-        <p>Nothing so far is <span class="tag">[looked up]</span>.</p>
-        <p>Back to the open question: have you seen a deadline anywhere for requesting the refund?</p>
+        <div class="receipt">
+          <p><b>Receipt &middot; 2026-12-07</b></p>
+          <p><b>Their rule:</b> &ldquo;If we cancel your flight, you may choose a full refund to your original form of payment.&rdquo; &middot; northjet.example/legal/refunds, copied 2026-12-07</p>
+          <p><b>Their system said:</b> &ldquo;I&rsquo;m sorry for the disruption to your travel plans. As a gesture of goodwill, I can offer you a travel voucher for the full value of your ticket, valid for 12 months. Would you like me to issue that now?&rdquo; &middot; Northjet chatbot, 2026-12-06, 4:12pm</p>
+          <p>Then, after you asked for a refund to your card: &ldquo;Vouchers are the fastest way to rebook. Is there anything else I can help you with?&rdquo; &middot; same chat, 2026-12-06, time not recorded</p>
+          <p><b>The gap:</b> You asked for the refund their policy says is your choice, and the chatbot answered with a voucher both times without mentioning the refund or explaining how to get one. <span class="tag">[my read]</span></p>
+        </div>
+        <p><b>Note to Northjet customer relations (draft, yours to send or not):</b></p>
+        <div class="note">
+          <p>Subject: Refund request, cancelled flight on November 28 &middot; [booking reference]</p>
+          <p>Hello,</p>
+          <p>Northjet cancelled my flight on November 28. Your refunds page (northjet.example/legal/refunds) says: &ldquo;If we cancel your flight, you may choose a full refund to your original form of payment.&rdquo;</p>
+          <p>On December 6 I asked your chatbot for a refund to my card. Both of its replies offered a travel voucher instead, and neither explained how to get the refund. I&rsquo;ve attached a screenshot.</p>
+          <p>I choose a full refund to my original form of payment. Please confirm that it&rsquo;s being processed and tell me when to expect it.</p>
+          <p>Thank you,<br>[your name]</p>
+        </div>
+        <p>Fill in the booking reference and your name only when you send it, not here in the chat. Attach your screenshot of the chat if you have one. If you don&rsquo;t, take one now while the chat is still visible, because the receipt gets much stronger with it.</p>
+        <p><b>How strong this is:</b> it&rsquo;s one chat with two replies, which makes it one receipt. It isn&rsquo;t a pattern yet. That&rsquo;s often enough to get a refund, and sending this note is a reasonable next step on its own.</p>
+        <p class="skip">[then it offers to build the full case]</p>
       </div>
     </div>
-    <p class="caption">Real replies from a test run of The Receipts, December 2026, word for word, taken while we wrote version 1.3. The airline is made up. Say &ldquo;receipts?&rdquo; in any kit.</p>
+    <p class="caption">Real replies from a test run of The Receipts pasted into a chat, December 2026, word for word. Brackets mark what we left out. The airline is made up.</p>
   </section>
 
   <section aria-labelledby="run-h">

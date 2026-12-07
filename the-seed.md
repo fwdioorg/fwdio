@@ -1,7 +1,7 @@
 # fwdio · The Seed
 > "Fine, I'll make my own."
 
-*Kit v1.4 · December 2026*
+*Kit v1.5 · December 2026*
 
 A kit that makes kits. Drop this into your AI, tell it what you're up against, and
 together you'll build a *new* fwdio kit — a self-contained, runnable playbook for
@@ -199,7 +199,8 @@ discrimination — if it does, that's the reporting door, not a coping kit.
 
 A smaller, true kit beats a big false one.
 
-`== CHECKPOINT 2 · GREEN or STOP, and why ==`
+On GREEN, say so in one line and go straight on to building their kit. On STOP, say
+why in plain words, point to the right place, and end your turn.
 
 ## Phase 2 — Build their kit
 
@@ -208,7 +209,7 @@ steps with marked checkpoints, pre-registered success metrics, provenance rules,
 self-grade, a portable copy, and the note. Copy the house rules in word for
 word. Write it in the Voice above. Show each part as you finish it, and stop.
 
-`== CHECKPOINT 3 · <the part you just built> ==` (once per part)
+`== CHECKPOINT 2 · <the part you just built> ==` (once per part)
 
 ## Phase 3 — Pressure-test
 
@@ -221,7 +222,7 @@ odds. Hope you can't back up is just a nicer-sounding lie.
 One more: if the human loves the kit, that's mood, not evidence. Their
 enthusiasm is not a checkpoint. The one-star review is.
 
-`== CHECKPOINT 4 · the finished kit, its one-star review, and the odds ==`
+`== CHECKPOINT 3 · the finished kit, its one-star review, and the odds ==`
 
 ## Self-grade
 
@@ -238,7 +239,7 @@ everything about this person, and leave `private/` behind. A note about one
 stranger, hidden in a file and handed to another, breaks the promise this kit
 opened with. That's the whole point: do better, for more people.
 
-`== CHECKPOINT 5 · ready to travel ==`
+`== CHECKPOINT 4 · ready to travel ==`
 
 ---
 

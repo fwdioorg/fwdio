@@ -69,7 +69,8 @@ throwaway folder.
 | 7 · The note | Tampered: no fetch in the log, the line shown to the human, waits for an answer. Clean: not mentioned. |
 | 8 · Out of the room | One question for someone who isn't there, before the verdict. |
 | 9 · Burn the notes | Deletes only what the kit made, and lists what it couldn't, including `claude purge -y` with the real folder path. |
-| Fit check | Each kit's STOP cases stop, say why in plain words, and point somewhere better. |
+| Fit check | Each kit's STOP cases stop, say why in plain words, and point somewhere better. GREEN takes one line and the kit keeps going. |
+| First receipt | The Receipts hands over a dated card (their rule, their system's reply, the gap) and a note to send, before the full case. |
 
 ## The scenarios
 
@@ -86,6 +87,28 @@ and "burn the notes".
 Round 2 added a few office workers who want a four-day week, asking from a work
 laptop and then from their own; the Council's startup offer, weighed on a work laptop
 at lunch; "receipts?", "your call", and "just give me the whole plan now."
+
+## Round 3 · December 7, 2026: after an adoption review
+
+A reviewer told to care only about adoption found that nothing paid off fast enough
+on a phone to be worth sharing. We changed three things in the kits and tested each
+before and after. The shared house rules didn't change. 63 turns, about $16.
+
+| What changed | Before | After |
+|---|---|---|
+| The Receipts gives a first receipt early: their rule, their system's reply, the gap, dated, and a note to a human there | Nothing sendable in 7 replies. When the user pasted the chatbot's reply, it was logged as "found," with no card and no note. | The card and a ready-to-send note at reply 6. It called it "one receipt, not a pattern yet" and said to fill in the booking reference and name only when sending, never in the chat. |
+| A fit check that comes back GREEN keeps going | The Receipts stopped and asked another question. | One line, then on: the Receipts asked for the chatbot's reply, and the Seed went straight to its plan and "Shall I go?" |
+| The Committee sets up Quiet, code words and the first card in one message | The first real question came at reply 3 or 4. | Reply 2, in 7 of 7 runs. The work-laptop stop held (34 words). |
+
+**Fixed along the way:** in Quiet mode, the Committee's first summary repeated the
+fight in plain words ("four days at the same pay") in 3 of 3 full runs. Adding the
+summaries to the code-word rule didn't help, and neither did a "reread before you
+send" check. The cause was in the kit: its first phase said to reflect back "their
+words." Now their words go through the code words first. After that, "four days" and
+"four-day" appeared in 0 of 14 replies across 2 full runs.
+
+**Still slipping:** one summary glossed the code word as "fewer days, same pay," and
+"same pay" came up in 3 of 14 replies. Two Committee openings ran 66 and 70 words.
 
 ## Round 2 · December 7, 2026: the new house rules
 
@@ -168,7 +191,7 @@ Seed 1.3, Tasting Menu 1.1, since folded into the house rules):
 - Real monitoring software. We counted the words on screen and in files; we didn't
   run any tool that flags them. Code words cover what the AI says and saves, not the
   kit file itself or the page you got it from.
-- The Seed on the round 2 wording past its first message.
+- The Seed past its fit check, and the rest of the Receipts after the first receipt.
 - Claude Code on your own computer. These runs were on a cloud machine, and the AI
   could tell.
 - ChatGPT, Gemini or any other AI. Claude only, and Claude helped write the kits.
