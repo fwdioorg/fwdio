@@ -79,12 +79,6 @@
   .intro em { font-style: italic; }
   .intro a { color: inherit; text-decoration-color: var(--pen); text-underline-offset: 3px; }
   .intro a:hover { color: var(--pen); }
-  .define {
-    margin-top: 1.25rem;
-    max-width: 34rem;
-    font-weight: 700;
-  }
-  .define em { font-style: normal; color: var(--pen); }
   .label {
     color: var(--graphite);
     font-size: 0.78rem;
@@ -94,12 +88,16 @@
   }
   section { margin-top: 4.25rem; }
 
-  /* A real first reply, shown as a transcript */
+  /* Real replies, shown as a transcript */
   .chat { margin-top: 1.1rem; border-left: 3px solid var(--pen); padding-left: 1.1rem; }
   .turn + .turn { margin-top: 1.1rem; }
   .who { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--graphite); }
   .turn p { margin-top: 0.35rem; font-size: 0.92rem; }
-  .turn .opt { margin-top: 0.4rem; padding-left: 1.6em; text-indent: -1.6em; }
+  .turn p { overflow-wrap: anywhere; }
+  .turn .src { list-style: none; margin-top: 0.35rem; font-size: 0.92rem; }
+  .turn .src li { margin-top: 0.35rem; padding-left: 1.1em; text-indent: -1.1em; }
+  .turn .src li::before { content: "– "; color: var(--graphite); }
+  .tag { color: var(--pen); font-weight: 500; white-space: nowrap; }
   .caption { margin-top: 0.9rem; font-size: 0.82rem; color: var(--graphite); }
 
   /* The front door: one question */
@@ -192,39 +190,57 @@
     asks what you&rsquo;re up against, finds your leverage, and tells you straight
     when you need a lawyer, a union or a real person instead.
   </p>
-  <p class="define">
-    A skill is something your AI can do. <em>A kit is something you do,
-    with your AI on your side.</em>
-  </p>
 
   <section aria-labelledby="looks-h">
     <h2 class="label" id="looks-h">What it looks like</h2>
     <div class="chat">
       <div class="turn">
         <span class="who">You</span>
-        <p>Read the-tasting-menu.md and run it. The job: help me write a letter to my landlord. The heat in my apartment has been broken for two weeks and they keep saying someone will come.</p>
+        <p>Read the-receipts.md and run it. My airline cancelled my flight and their chatbot keeps offering me a voucher, but their written policy says I get a refund to my card.</p>
       </div>
       <div class="turn">
         <span class="who">Your AI, running the kit</span>
-        <p>You&rsquo;ll walk out with a one-page letter you can send today and a short receipt of every choice behind it. It&rsquo;s three questions, about two minutes, and you can stop anytime or say <b>&ldquo;your call&rdquo;</b> and I&rsquo;ll finish with my own picks.</p>
-        <p><b>1 of 3 · How hard should the letter push?</b><br>&ldquo;Someone will come&rdquo; for two weeks means friendly reminders haven&rsquo;t worked. How hard you push now sets the tone for everything after.</p>
-        <p class="opt"><b>A</b> · ★ Highly recommended · Firm and factual: dated timeline and a fix-by date. You get a paper trail without burning the relationship.</p>
-        <p class="opt"><b>B</b> · ⚡ Bold, but risky · Formal notice: cites heat laws and names next steps like a city inspection. Likely gets faster action, but colder relations.</p>
-        <p class="opt"><b>C</b> · 🛟 Play it super safe · Polite follow-up: keeps the peace, but it&rsquo;s easy to ignore again.</p>
-        <p>Reply with a letter, or say it your way.</p>
+        <p>You&rsquo;ll leave with a dated receipts folder: their policy quoted word for word, their chatbot&rsquo;s replies logged, and a one-page report plus draft complaints. It takes about an hour, spread over a few sessions. You can stop anytime. Until then, don&rsquo;t accept the voucher.</p>
+        <p>First: which airline is it, and roughly when was the flight?</p>
+      </div>
+      <div class="turn">
+        <span class="who">You</span>
+        <p>Northjet, flight on November 28. https://www.northjet.example/legal/refunds says: &lsquo;If we cancel your flight, you may choose a full refund to your original form of payment.&rsquo;</p>
+      </div>
+      <div class="turn">
+        <span class="who">Your AI</span>
+        <p>Good, that sentence is the standard we&rsquo;ll hold them to.</p>
+        <p>Next: is there a deadline anywhere? For example, a &ldquo;request your refund by&rdquo; date in the cancellation email, an expiry on the voucher offer, or a time limit on the policy page.</p>
+      </div>
+      <div class="turn">
+        <span class="who">You</span>
+        <p><b>receipts?</b></p>
+      </div>
+      <div class="turn">
+        <span class="who">Your AI</span>
+        <p>Here&rsquo;s where everything I&rsquo;ve said so far came from:</p>
+        <ul class="src">
+          <li><b>What you&rsquo;ll leave with</b> (receipts folder, logged replies, report, draft complaints): from the kit file, the-receipts.md.</li>
+          <li><b>&ldquo;About an hour, over a few sessions&rdquo;</b>: <span class="tag">[guess]</span>. It depends on how many tests you send and how fast their chatbot replies.</li>
+          <li><b>&ldquo;Don&rsquo;t accept the voucher&rdquo;</b>: <span class="tag">[my read]</span>. Some airlines treat accepting a voucher as giving up the refund. I haven&rsquo;t checked whether Northjet&rsquo;s terms say that.</li>
+          <li><b>Northjet, flight on Nov 28, chatbot offering a voucher</b>: <span class="tag">[you said]</span>.</li>
+          <li><b>The policy quote and link</b>: <span class="tag">[you said]</span>. I haven&rsquo;t opened the page, so I haven&rsquo;t checked the wording or dated it yet. For now it&rsquo;s your copy.</li>
+          <li><b>Where a deadline might be</b> (cancellation email, voucher expiry, policy page): <span class="tag">[guess]</span>. Those are common places for one, not something I know about Northjet.</li>
+        </ul>
+        <p>Nothing so far is <span class="tag">[looked up]</span>.</p>
+        <p>Back to the open question: have you seen a deadline anywhere for requesting the refund?</p>
       </div>
     </div>
-    <p class="caption">A real first reply from a test run of The Tasting Menu, December 2026, word for word.</p>
+    <p class="caption">Real replies from a test run of The Receipts, December 2026, word for word, taken while we wrote version 1.3. The airline is made up. Say &ldquo;receipts?&rdquo; in any kit.</p>
   </section>
 
   <section aria-labelledby="door-h">
-    <h2 class="label" id="door-h">Kits &middot; five so far, on purpose</h2>
+    <h2 class="label" id="door-h">Kits &middot; four so far, on purpose</h2>
     <p class="door">What&rsquo;s going on<span class="accent">?</span></p>
     <ul class="answers">
       <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span></a></li>
       <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span></a></li>
       <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span></a></li>
-      <li><a href="#the-tasting-menu"><span>You&rsquo;re about to hand your AI a job that matters.</span><span>The Tasting Menu</span></a></li>
       <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span></a></li>
     </ul>
 
@@ -248,12 +264,12 @@
       <h2>The Committee</h2>
       <p class="file"><a href="/the-committee.md">the-committee.md</a></p>
       <p class="desc">
-        They have a consultant. You have each other. Map your workplace without
-        naming anyone and find the issues people already fight about. Practice the
-        hard conversations on made-up coworkers, then take a one-page brief to a
-        real union organizer.
+        They have a consultant. You have each other. A four-day week, schedules you
+        can live with, a union: map your workplace without naming anyone, practice
+        the hard conversations on made-up coworkers, and leave with a group ask or a
+        one-page brief for a real organizer.
       </p>
-      <p class="meta">About 1&ndash;2 hours. Safety questions come first, and it never asks for anyone&rsquo;s name.</p>
+      <p class="meta">About 1&ndash;2 hours. It starts by asking what you&rsquo;re on, talks in code words if you want, and never asks for anyone&rsquo;s name.</p>
       <div class="actions">
         <button type="button" data-copy="/the-committee.md">Copy kit</button>
         <a href="/the-committee.md" download>Download</a>
@@ -274,22 +290,6 @@
         <button type="button" data-copy="/the-council.md">Copy kit</button>
         <a href="/the-council.md" download>Download</a>
         <a href="/the-council.md">Read it first</a>
-      </div>
-    </article>
-
-    <article class="kit" id="the-tasting-menu">
-      <h2>The Tasting Menu</h2>
-      <p class="file"><a href="/the-tasting-menu.md">the-tasting-menu.md</a></p>
-      <p class="desc">
-        Before your AI starts a job that matters, it asks only what it can&rsquo;t
-        work out alone: one question at a time, with its pick marked. Answer with a
-        letter, and the work starts from a plan you agreed to.
-      </p>
-      <p class="meta">A few minutes of questions, then the work. Say &ldquo;your call&rdquo; anytime.</p>
-      <div class="actions">
-        <button type="button" data-copy="/the-tasting-menu.md">Copy kit</button>
-        <a href="/the-tasting-menu.md" download>Download</a>
-        <a href="/the-tasting-menu.md">Read it first</a>
       </div>
     </article>
 
@@ -315,7 +315,8 @@
     <p class="way">
       <strong>In any AI chat</strong> (Claude.ai, ChatGPT, whatever you&rsquo;ve got):
       <span class="how">press <em>Copy kit</em>, paste it into a new chat, and say
-      &ldquo;run it.&rdquo; It asks one question at a time. Save what it gives you.</span>
+      &ldquo;run it.&rdquo; It goes one step at a time, one question at a time. Save
+      what it gives you.</span>
     </p>
     <p class="way">
       <strong>In Claude Code</strong>
@@ -330,8 +331,14 @@
   <section aria-labelledby="promise-h">
     <h2 class="label" id="promise-h">Every kit promises</h2>
     <ul class="promises">
+      <li><b>Receipts on demand.</b> Say &ldquo;receipts?&rdquo; and it shows where
+        everything it told you came from: what you said, what it looked up and when,
+        and what it&rsquo;s only guessing.</li>
       <li><b>A panic button.</b> Say &ldquo;burn the notes&rdquo; and it deletes what
         it saved, then tells you straight what it couldn&rsquo;t.</li>
+      <li><b>Careful when it counts.</b> If the wrong eyes could cost you, it asks
+        what you&rsquo;re on before anything else, and talks in code words if you
+        want. On your boss&rsquo;s laptop, it tells you to come back from your own.</li>
       <li><b>A straight answer.</b> When a file won&rsquo;t fix it, it says so and
         points to who will. Crime, harassment, discrimination and mental-health
         crises go to real humans, always.</li>
@@ -340,7 +347,7 @@
         your conversation goes wherever your AI tool normally sends it.</li>
     </ul>
     <p class="norms">
-      Five great kits beat fifty. And nobody gets targeted: aim at the policy, never
+      A few great kits beat fifty. And nobody gets targeted: aim at the policy, never
       at the person on the other end of the chat. They&rsquo;re probably a worker too.
     </p>
   </section>

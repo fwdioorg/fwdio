@@ -21,32 +21,39 @@ Live at [fwdio.org](https://fwdio.org).
   leaves you with dated, quotable evidence a regulator, lawyer, union or reporter
   can use. Replaces `policy-eval-kit.md`; the old URL redirects here.
 - [`the-committee.md`](the-committee.md) — for when something at work has to
-  change and you can't change it alone. Safety first, a map of the workplace with
-  no names, the issues people already fight about, practice conversations with
-  made-up coworkers, and a one-page brief for a real union organizer.
+  change and you can't change it alone: a four-day week, schedules you can live
+  with, a union. It starts by asking what you're on, talks in code words if you
+  want, maps the workplace with no names, practices the hard conversations on
+  made-up coworkers, and leaves you with a group ask or a one-page brief for a
+  real organizer.
 - [`the-council.md`](the-council.md) — five minds around your hardest decision:
   blind pitches, real dissent, an empty chair for whoever isn't in the room, and a
   verdict with kill criteria and a minority report.
-- [`the-tasting-menu.md`](the-tasting-menu.md) — for when you're about to hand
-  your AI a job that matters. It asks only what it can't work out alone, one
-  question at a time with its pick marked, and shows you a receipt of every
-  decision before any work starts.
 - [`the-seed.md`](the-seed.md) — a kit that makes kits. Finds your real leverage,
   tells you honestly when a markdown file isn't the answer, and builds a new kit
   for your situation that you can keep and pass on.
+
+Every kit runs one step at a time and asks only what it can't look up, one
+question at a time, with its pick marked ★ so you can answer with a letter. Say
+**"your call"** to hand it the rest of a step, **"receipts?"** to see where
+everything it told you came from, and **"burn the notes"** to delete what it saved.
+When the wrong eyes could cost you, it asks what you're on first and talks in code
+words if you want. The Tasting Menu, a short-lived fifth kit, was folded into these
+house rules; its old link goes to the homepage.
 
 How the kits are tested, what we found and what we haven't checked yet:
 [`TESTING.md`](TESTING.md).
 
 ## Norms
 
-- **Curation over volume.** Five great kits beat fifty.
+- **Curation over volume.** A few great kits beat fifty.
 - **Honesty over hype.** Every kit must be able to say "a markdown file isn't the
   answer here." Crime, harassment, discrimination and mental-health crises route
   to real humans, always.
 - **Aim at the policy, never the person.** No kit helps anyone target an
   individual, including the worker on the other end of the chat.
-- **A panic button in every kit.** Say "burn the notes" and the kit deletes what
+- **Receipts and a panic button in every kit.** Say "receipts?" and the kit shows
+  where everything it told you came from. Say "burn the notes" and it deletes what
   it saved, then says plainly what it couldn't.
 - **Dumb-simple hosting.** Static page, raw `.md` downloads, one small script for
   the Copy kit button. No backend.

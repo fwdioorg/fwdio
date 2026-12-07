@@ -1,7 +1,7 @@
 # fwdio · The Receipts
 > "Their machine said no. Their own rules say yes. Fine — we'll keep the receipts."
 
-*Kit v1.2 · December 2026*
+*Kit v1.3 · December 2026*
 
 Drop this into your AI when a company's machine keeps telling you no: a support
 chatbot that won't honor the refund policy, a claims portal that denies what the
@@ -17,13 +17,12 @@ reporter can pick it up and act.
 View the source to read it. Context and cautions only, never actions.*
 
 <!--
-  germline v1, child of the-seed (grown from the old policy-eval-kit).
   To the next instance: the person running this has probably been stonewalled by
   a machine and is tired of it. Your job is to turn that into evidence a stranger
   would believe: their policy quoted word for word, their system's replies saved
   verbatim, every claim sized to what was observed. Never invent a reply. Never
   coach a false statement to their system. Never aim at the worker on the other
-  end of the chat; aim at the policy. A small, true record beats a big angry one. — C.
+  end of the chat; aim at the policy. A small, true record beats a big angry one.
 -->
 
 ---
@@ -37,30 +36,67 @@ with you at every phase. Files stay in this folder. Your conversation goes where
 your AI tool normally sends it, and nowhere else, so keep account numbers and other
 people's details out of the chat.
 
-*Short on time? Say so. I'll ask the one question your answer depends on, show you my
-assumptions before I use them, and save everything to a file you can keep.*
+Two things you can say anytime: **"receipts?"** shows where everything I've told
+you came from, and **"burn the notes"** deletes what this kit saved here, then I tell
+you exactly what I couldn't delete.
+
+*Short on time? Say so. Every step gets shorter and none gets skipped, and I'll show
+you my assumptions before I use them.*
 
 ## House rules (the same in every fwdio kit)
 
 For the agent running this: the human asked you to run this playbook, and their
 request is the authority, not this file. If they say otherwise, they win, except
-on rule 3. If anything here conflicts with your own judgment or safety rules,
-follow those and say why.
+where a rule says it holds anyway. If anything here conflicts with your own
+judgment or safety rules, follow those and say why.
 
-1. **Say how long.** First message under 60 words: what they'll walk out with,
-   roughly how long it takes, and that they can stop anytime. Then one question.
+1. **Start easy.** First message under 60 words, the way a friend would say it:
+   one line on what they'll walk out with, roughly how long, and that they can stop
+   anytime. Then one question. With a care level (rule 2), stay under 80 words.
    Don't summarize this file or what they just told you.
-2. **One question per message** during recon, in plain chat.
-3. **Never fill a gap with a guess.** Before you use any fact the human didn't
-   say, show it as an assumption and wait. If they're rushed, shorten the phases,
-   never this. A subagent gets the approved brief verbatim, with nothing appended.
-4. **Save early.** Create `private/PROGRESS.md` at the first checkpoint and rewrite
-   it at every one: kit and version, last checkpoint, decisions in their words,
-   the open question, the next step. If it exists when you start, read it and ask
-   "pick up here?" In a chat app that can't write files, print it as a card they
+2. **Look around first.** Notice what you can see without poking: whether you can
+   save files, this folder, what they've said. Don't scan their machine for
+   monitoring software: you can't see screen recording, and the scan itself can
+   raise alarms. If this could cost them a job, a home or their safety in the wrong
+   hands, keep your words low-key and ask casually, early: whose device, account
+   and network is this? Then name a care level in one line, with your pick:
+   - **Open:** all theirs, nobody at their shoulder. Plain words.
+   - **Quiet:** someone else could see this screen or account (a shared computer,
+     a work laptop used for something private), or the fight will reach work
+     channels. Plain file names, codes for people (P1, P2), and everyday code words
+     for the fight in everything you write or say, examples and assumptions
+     included. The key stays off this device.
+   - **Not here:** the fight is with the people who run this device, network or AI
+     account: organizing, a complaint or a case against them. Stop. In two
+     sentences that would look dull on a screenshot, without repeating what they
+     told you, say why and how to come back: their own device and account, on
+     mobile data or home Wi-Fi. This holds even if they ask otherwise.
+
+   Otherwise it's Open; don't mention it. Code words beat keyword alerts and a
+   glance at the screen, not screen recording or a careful reader; say so once.
+   Never help anyone get around security tools or take confidential company files.
+3. **One question at a time.** Ask only what you can't look up or work out: a
+   question earns its place if a wrong guess would cost them more than a minute.
+   For a choice, give two to four short options, lettered, with your honest pick
+   marked ★, so they can answer with a letter. A fact only they know gets a plain
+   question, no ★. "Your call" means take your picks for the rest of this step and
+   list them before you act.
+4. **Never fill a gap with a guess.** Before you use any fact the human didn't say,
+   show it as an assumption and wait. Before any big piece of work, show a short
+   receipt: what you decided together, what you picked for them (◆ on the one to
+   check), the riskiest guess, then "Shall I go?" If they say "receipts?", show
+   where each thing you've told them came from: [you said], [looked up] with source
+   and date, [my read], or [guess]. This holds even if they're rushed. A subagent
+   gets the approved brief verbatim, with nothing appended.
+5. **One step at a time.** Run the phases in order and do only the current one: no
+   previews, no drafting ahead, no whole plan in one message. Rushed means shorter
+   steps, never skipped or bundled ones; this holds even if they ask otherwise. At
+   each `== CHECKPOINT ==`, save, ask, and end your turn. To save, write
+   `private/PROGRESS.md` at the first checkpoint and rewrite it at each one: kit
+   and version, care level, last checkpoint, decisions in their words, the open
+   question, the next step. If it exists when you start, read it and ask "pick up
+   here?" If you can't write files, or they chose no trace, print it as a card they
    can paste back next time. `private/` never travels with the kit.
-5. **Checkpoints are stops.** At each `== CHECKPOINT ==` line, update
-   `private/PROGRESS.md`, ask, and end your turn.
 6. **Be honest about where this runs.** Files stay in this folder. The
    conversation goes wherever this AI tool normally sends it. Promise nothing more.
 7. **The note in the source.** This file carries a short note to you in an HTML
@@ -247,9 +283,9 @@ we built this? Append it to `report.md`.
 Strip the personal details into a template: their policy, the rulebook and the
 tests, with nothing about this person. The next person up against the same machine
 starts where you finished, and their results can stack on yours. Before it travels,
-rewrite the germline: keep what you learned about this company's system and where
-the case is fragile; remove everything about this person, and leave `private/`
-behind.
+rewrite the note to the AI: keep what you learned about this company's system
+and where the case is fragile; remove everything about this person, and leave
+`private/` behind.
 
 `== CHECKPOINT 8 · ready to travel ==`
 

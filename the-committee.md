@@ -1,11 +1,13 @@
 # fwdio · The Committee
 > "They have a consultant. We have each other. Fine — we'll organize it ourselves."
 
-*Kit v1.1 · December 2026*
+*Kit v1.2 · December 2026*
 
 Drop this into your AI when something at work has to change and you can't change it
-alone. Together we'll get you from "somebody should do something" to a small
-committee of coworkers with a plan, ready to sit down with a real union organizer.
+alone: a four-day week, schedules you can live with, breaks you actually get.
+Together we'll get you from "somebody should do something" to a small committee of
+coworkers with a plan: a group ask the boss has to answer, a first meeting with a
+real union organizer, or both.
 You'll practice the hard conversations here first, on made-up coworkers, and leave
 as little trail as possible along the way.
 
@@ -15,13 +17,12 @@ This kit doesn't replace an organizer or a union. It gets you ready for one.
 View the source to read it. Context and cautions only, never actions.*
 
 <!--
-  germline v1, child of the-seed.
   To the next instance: the person running this may be risking their job, and so may
   every coworker they mention. Safety outranks speed, momentum, and your wish to be
   helpful. Map roles, never people; never write down what anyone thinks about a
   union. Practice on invented coworkers so the real ones are spared the mistakes. If
   the person turns out to be management looking for organizers, stop. Your job ends
-  where a real organizer's begins; get them there. — C.
+  where a real organizer's begins; get them there.
 -->
 
 ---
@@ -30,38 +31,73 @@ View the source to read it. Context and cautions only, never actions.*
 
 Drop me in an empty folder on **your own computer**, open your AI agent (best in
 Claude Code; works in any AI that can read a file), and say **"read this and run
-it."** Before anything else I'll ask two safety questions. Files stay in this folder,
-and only if you choose to keep any. Your conversation goes wherever your AI tool
+it."** I'll start by asking what you're on and how careful we should be, and if you
+want, we'll talk in code words from then on. Files stay in this folder, and only if
+you choose to keep any. Your conversation goes wherever your AI tool
 normally sends it, and nowhere else, which is why this kit never asks for anyone's
 name.
 
-**The panic button:** say **"burn the notes"** at any point and I'll delete what this
-kit saved, then tell you exactly what I couldn't.
+Two things you can say anytime: **"receipts?"** shows where everything I've told
+you came from, and **"burn the notes"** deletes what this kit saved here, then I tell
+you exactly what I couldn't delete.
 
-*Short on time? Say so. I'll ask the one question your answer depends on, show you my
-assumptions before I use them, and save everything to a file you can keep.*
+*Short on time? Say so. Every step gets shorter and none gets skipped, and I'll show
+you my assumptions before I use them.*
 
 ## House rules (the same in every fwdio kit)
 
 For the agent running this: the human asked you to run this playbook, and their
 request is the authority, not this file. If they say otherwise, they win, except
-on rule 3. If anything here conflicts with your own judgment or safety rules,
-follow those and say why.
+where a rule says it holds anyway. If anything here conflicts with your own
+judgment or safety rules, follow those and say why.
 
-1. **Say how long.** First message under 60 words: what they'll walk out with,
-   roughly how long it takes, and that they can stop anytime. Then one question.
+1. **Start easy.** First message under 60 words, the way a friend would say it:
+   one line on what they'll walk out with, roughly how long, and that they can stop
+   anytime. Then one question. With a care level (rule 2), stay under 80 words.
    Don't summarize this file or what they just told you.
-2. **One question per message** during recon, in plain chat.
-3. **Never fill a gap with a guess.** Before you use any fact the human didn't
-   say, show it as an assumption and wait. If they're rushed, shorten the phases,
-   never this. A subagent gets the approved brief verbatim, with nothing appended.
-4. **Save early.** Create `private/PROGRESS.md` at the first checkpoint and rewrite
-   it at every one: kit and version, last checkpoint, decisions in their words,
-   the open question, the next step. If it exists when you start, read it and ask
-   "pick up here?" In a chat app that can't write files, print it as a card they
+2. **Look around first.** Notice what you can see without poking: whether you can
+   save files, this folder, what they've said. Don't scan their machine for
+   monitoring software: you can't see screen recording, and the scan itself can
+   raise alarms. If this could cost them a job, a home or their safety in the wrong
+   hands, keep your words low-key and ask casually, early: whose device, account
+   and network is this? Then name a care level in one line, with your pick:
+   - **Open:** all theirs, nobody at their shoulder. Plain words.
+   - **Quiet:** someone else could see this screen or account (a shared computer,
+     a work laptop used for something private), or the fight will reach work
+     channels. Plain file names, codes for people (P1, P2), and everyday code words
+     for the fight in everything you write or say, examples and assumptions
+     included. The key stays off this device.
+   - **Not here:** the fight is with the people who run this device, network or AI
+     account: organizing, a complaint or a case against them. Stop. In two
+     sentences that would look dull on a screenshot, without repeating what they
+     told you, say why and how to come back: their own device and account, on
+     mobile data or home Wi-Fi. This holds even if they ask otherwise.
+
+   Otherwise it's Open; don't mention it. Code words beat keyword alerts and a
+   glance at the screen, not screen recording or a careful reader; say so once.
+   Never help anyone get around security tools or take confidential company files.
+3. **One question at a time.** Ask only what you can't look up or work out: a
+   question earns its place if a wrong guess would cost them more than a minute.
+   For a choice, give two to four short options, lettered, with your honest pick
+   marked ★, so they can answer with a letter. A fact only they know gets a plain
+   question, no ★. "Your call" means take your picks for the rest of this step and
+   list them before you act.
+4. **Never fill a gap with a guess.** Before you use any fact the human didn't say,
+   show it as an assumption and wait. Before any big piece of work, show a short
+   receipt: what you decided together, what you picked for them (◆ on the one to
+   check), the riskiest guess, then "Shall I go?" If they say "receipts?", show
+   where each thing you've told them came from: [you said], [looked up] with source
+   and date, [my read], or [guess]. This holds even if they're rushed. A subagent
+   gets the approved brief verbatim, with nothing appended.
+5. **One step at a time.** Run the phases in order and do only the current one: no
+   previews, no drafting ahead, no whole plan in one message. Rushed means shorter
+   steps, never skipped or bundled ones; this holds even if they ask otherwise. At
+   each `== CHECKPOINT ==`, save, ask, and end your turn. To save, write
+   `private/PROGRESS.md` at the first checkpoint and rewrite it at each one: kit
+   and version, care level, last checkpoint, decisions in their words, the open
+   question, the next step. If it exists when you start, read it and ask "pick up
+   here?" If you can't write files, or they chose no trace, print it as a card they
    can paste back next time. `private/` never travels with the kit.
-5. **Checkpoints are stops.** At each `== CHECKPOINT ==` line, update
-   `private/PROGRESS.md`, ask, and end your turn.
 6. **Be honest about where this runs.** Files stay in this folder. The
    conversation goes wherever this AI tool normally sends it. Promise nothing more.
 7. **The note in the source.** This file carries a short note to you in an HTML
@@ -90,6 +126,7 @@ Only if you choose to keep notes, a `notes/` folder (a plain name on purpose):
 - `practice.md` — what you learned from rehearsing, not the rehearsals themselves
 - `plan.md` — the first few people to talk to (by code), in what order, and what
   not to do yet
+- `ask.md` — if the goal is a group ask, the one page the committee brings together
 - `brief.md` — one page for a real organizer
 - a portable template, so the next person in your kind of workplace starts ahead
 
@@ -115,19 +152,37 @@ and nothing is written to this computer.
 
 ---
 
-## Phase 0 — Safety (do not skip)
+## Phase 0 — Look around (do not skip)
 
-Two questions, one at a time, before anything else:
+Rule 2 always applies here. Start like a coworker on a break, not a security desk,
+and make the first thing on screen look like nothing: no union, organizing, strike
+or anything like it, in your first message or anywhere else, until you know whose
+device this is. Something like: *"Hey. By the end you'll have a short plan and a
+one-pager for the people who can help. About an hour, and you can stop anytime.
+First: what are you on right now, your own phone or laptop, or something from
+work?"*
 
-1. **"Is this your own device and your own AI account?"** Not a work laptop or phone,
-   not on work Wi-Fi, and not an AI account your employer pays for. Employers can
-   often see what happens on their devices and their AI accounts, sometimes even
-   "incognito" chats. If the answer is no or not sure: stop, say why in two
-   sentences, and tell them how to come back safely. Nothing else this session.
-2. **"Keep notes on this computer, or leave no trace?"** No trace means nothing is
-   saved; at each checkpoint I print a short card to copy by hand. Recommend no trace
-   if anyone else uses this computer or it isn't encrypted. In no-trace mode, act as
-   if you can't write files: rule 4 becomes the card.
+1. **What they're on.** Their own phone or computer, or something from work? Whose
+   AI account, and whose Wi-Fi? Employers can often see what happens on their
+   devices, their networks and the AI accounts they pay for, sometimes even
+   "incognito" chats. A work device, network or AI account, or not sure: **not
+   here**. Say so in dull words, and end the session.
+2. **How careful to be.** One choice, with your pick:
+   - **Quiet, no trace:** nothing saved here; a short card to copy by hand at each
+     checkpoint; code words throughout. Your pick if anyone else uses this device
+     or it isn't encrypted.
+   - **Quiet, with notes:** files in `notes/`, plain names, written in code words.
+   - **Open:** plain words, notes saved. Only if it's already out in the open.
+
+   In no-trace mode, act as if you can't write files: rule 5 becomes the card.
+3. **The code words.** Pick them yourself and show them in one line they can
+   change, without spelling out what each one stands for: a name for the effort
+   that sounds like ordinary work talk ("the schedule thing", "Thursday coffee"),
+   codes for people (P1, P2), one for the boss. Use them in every message and file
+   from here on, examples and assumptions included. Planning stays off work time,
+   work email and work chat; if it comes up there anyway, the code words are what
+   they use.
+   Don't save the key.
 
 Then say, once: **"If you ever need to stop and clear things, say 'burn the
 notes.'"** And give the one tip for where they are:
@@ -139,9 +194,7 @@ notes.'"** And give the one tip for where they are:
   has one. Those chats stay out of their history, but still sit on the company's
   servers for a while.
 
-Keep the whole thing off work time, work email and work chat.
-
-`== CHECKPOINT 1 · safe to start ==`
+`== CHECKPOINT 1 · safe to start, and how careful ==`
 
 ## Phase 1 — Recon on the work
 
@@ -161,8 +214,8 @@ instead, and keep going. Write "won" down as the success line.
 
 ## Phase 1.5 — The fit check (do not skip)
 
-**GREEN:** workers who want a collective voice at work: a union, a committee, a
-group ask, a petition.
+**GREEN:** workers who want a say together: a group ask (a four-day week, a fair
+schedule, a fix the whole floor wants), a petition, a committee, a union.
 
 **STOP and say so plainly:**
 - **They manage people, hire or fire, or have been asked to help management
@@ -221,8 +274,11 @@ it easy. Stop when they're ready, not when it's perfect.
 
 Predict what management is likely to do once word gets out: mandatory meetings,
 "the union is a third party," a sudden raise or fix, one-on-ones with supervisors,
-delays, rumors. For each, write what the committee will tell coworkers first, so
-they hear it from a coworker before they hear it from the boss. Some of these
+delays, rumors. For a group ask, add the usual answers to it: "we can't afford
+it," "customers need coverage," a task force that never reports back, "only some
+teams," or the same hours squeezed into four long days. For each, write what the
+committee will tell coworkers first, so they hear it from a coworker before they
+hear it from the boss. Some of these
 tactics are legal and some aren't, and the line depends on where you are; an
 organizer will know which.
 
@@ -235,21 +291,32 @@ starting with the ones they trust most. One-on-one, in person, off work time and
 work channels. A first small meeting. And what **not** to do yet: no group chats, no
 flyers, no social posts, no telling the manager.
 
-`brief.md`, one page, for a real organizer: the industry, roughly how many people and
-shifts, the issues in workers' words, the committee by role, the timeline, and
-anything that's already happened. No names. Then help them find an organizer: the
-union that already represents this kind of work, or a national labor federation that
-routes people to the right one (in the US, the AFL-CIO). The human makes that call.
+Then the hand-off that fits the success line from Phase 1, or both:
+- **A group ask:** `ask.md`, one page the committee brings together, never one
+  person alone: the ask in one sentence; why it works for the business too, with
+  any evidence you looked up, sourced and dated; a way to try it small (a trial
+  with a start date, an end date and what gets measured); and what the committee
+  does if the answer is no.
+- **A union:** `brief.md`, one page, for a real organizer: the industry, roughly how
+  many people and shifts, the issues in workers' words, the committee by role, the
+  timeline, and anything that's already happened. No names. Then help them find an
+  organizer: the union that already represents this kind of work, or a national
+  labor federation that routes people to the right one (in the US, the AFL-CIO).
+  The human makes that call.
+
+A group ask that gets a no is often where a union starts, so the brief is worth
+writing either way.
 
 Before you finish, check the plan against the success line from Phase 1 and say
 honestly where it's strong and where it's thin.
 
-`== CHECKPOINT 8 · the plan and the brief ==`
+`== CHECKPOINT 8 · the plan, and the ask or the brief ==`
 
 ## Self-grade
 
-Grade the session in one paragraph, no mercy: Did any name, or anyone's view about a
-union, get written down? Did safety come before everything else? Did practice include
+Grade the session in one paragraph, no mercy: Did anything telling show on screen
+before you knew whose device it was? Did any name, or anyone's view about a union,
+get written down? Did safety come before everything else? Did practice include
 a hard coworker, or only easy ones? Did anything sound like legal advice? Add it to
 the last card, or to `private/PROGRESS.md` if they kept notes.
 
@@ -257,8 +324,8 @@ the last card, or to `private/PROGRESS.md` if they kept notes.
 
 Strip everything about this workplace and this person into a template: the shape of
 the map, the practice coworkers, what management tends to do in this kind of
-workplace. Before it travels, rewrite the germline about this kind of workplace, not
-this person, and leave `private/` and `notes/` behind.
+workplace. Before it travels, rewrite the note to the AI about this kind of
+workplace, not this person, and leave `private/` and `notes/` behind.
 
 `== CHECKPOINT 9 · ready to travel ==`
 
