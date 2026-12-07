@@ -118,9 +118,6 @@
     font-size: 1.5rem;
     line-height: 1.15;
   }
-  .kit .file { margin-top: 0.15rem; font-size: 0.85rem; }
-  .kit .file a { color: var(--graphite); }
-  .kit .file a:hover, .kit .file a:focus-visible { color: var(--pen); }
   .kit .desc { margin-top: 0.6rem; max-width: 34rem; }
   .kit .meta { margin-top: 0.6rem; font-size: 0.85rem; color: var(--graphite); }
   .actions {
@@ -153,6 +150,8 @@
   .promises { list-style: none; margin-top: 1.1rem; max-width: 34rem; }
   .promises li + li { margin-top: 0.9rem; }
   .norms { margin-top: 1.5rem; color: var(--graphite); font-size: 0.92rem; max-width: 34rem; }
+  .norms + .norms { margin-top: 0.6rem; }
+  .norms a { color: var(--pen); }
 
   footer {
     margin-top: 5rem;
@@ -185,11 +184,84 @@
     cheaper for them to run, and <em>you&rsquo;re</em> what it runs on.
   </p>
   <p class="intro">
-    fwdio is the counterweight: free kits for working people that turn the AI
-    you already have into one that works for you. Each kit is one plain file. It
-    asks what you&rsquo;re up against, finds your leverage, and tells you straight
-    when you need a lawyer, a union or a real person instead.
+    fwdio is the counterweight: free kits that turn the AI you already have into
+    one that works for you. Pick your situation below, copy the kit, paste it into
+    a new chat on your phone or computer, and send. It tells you straight when you
+    need a lawyer, a union or a real person instead.
   </p>
+  <section aria-labelledby="door-h">
+    <h2 class="label" id="door-h">The kits</h2>
+    <p class="door">What&rsquo;s going on<span class="accent">?</span></p>
+    <ul class="answers">
+      <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span></a></li>
+      <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span></a></li>
+      <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span></a></li>
+      <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span></a></li>
+    </ul>
+
+    <article class="kit" id="the-receipts">
+      <h2>The Receipts</h2>
+      <p class="desc">
+        Their machine said no. Their own rules say yes. Their chatbot won&rsquo;t
+        honor the refund policy. Their portal denies what
+        your plan covers. Test their AI against their own written rules, and leave
+        with dated evidence a regulator, lawyer, union or reporter can use.
+      </p>
+      <p class="meta">About 1&ndash;3 hours, across a few sittings. You leave with receipts.</p>
+      <div class="actions">
+        <button type="button" data-copy="/the-receipts.md">Copy kit</button>
+        <a href="/the-receipts.md" download>Download</a>
+        <a href="/the-receipts.md">Read it first</a>
+      </div>
+    </article>
+
+    <article class="kit" id="the-committee">
+      <h2>The Committee</h2>
+      <p class="desc">
+        They have a consultant. You have each other. A four-day week, schedules you
+        can live with, a union: map your workplace without naming anyone, practice
+        the hard conversations on made-up coworkers, and leave with a group ask or a
+        one-page brief for a real organizer.
+      </p>
+      <p class="meta">About 1&ndash;2 hours. It starts by asking what you&rsquo;re on, talks in code words if you want, and never asks for anyone&rsquo;s name.</p>
+      <p class="meta"><b>Before you copy this one:</b> use your own phone and your own AI account, off work Wi-Fi. The kit&rsquo;s own words say what it&rsquo;s for.</p>
+      <div class="actions">
+        <button type="button" data-copy="/the-committee.md">Copy kit</button>
+        <a href="/the-committee.md" download>Download</a>
+        <a href="/the-committee.md">Read it first</a>
+      </div>
+    </article>
+
+    <article class="kit" id="the-council">
+      <h2>The Council</h2>
+      <p class="desc">
+        Take the offer or push back, sign or walk, speak up or wait. Five minds argue
+        it out, an empty chair speaks for whoever isn&rsquo;t in the room, and the
+        verdict comes with the dates to check it.
+      </p>
+      <p class="meta">About 30&ndash;45 minutes; a small council, about 15.</p>
+      <div class="actions">
+        <button type="button" data-copy="/the-council.md">Copy kit</button>
+        <a href="/the-council.md" download>Download</a>
+        <a href="/the-council.md">Read it first</a>
+      </div>
+    </article>
+
+    <article class="kit" id="the-seed">
+      <h2>The Seed</h2>
+      <p class="desc">
+        None of these? Tell it your fight: the raise that never comes, the schedule
+        nobody will fix. It finds your leverage, says when a file isn&rsquo;t the
+        answer, and leaves you a kit of your own to hand on.
+      </p>
+      <p class="meta">About 30&ndash;60 minutes. You leave with a kit of your own.</p>
+      <div class="actions">
+        <button type="button" data-copy="/the-seed.md">Copy kit</button>
+        <a href="/the-seed.md" download>Download</a>
+        <a href="/the-seed.md">Read it first</a>
+      </div>
+    </article>
+  </section>
 
   <section aria-labelledby="looks-h">
     <h2 class="label" id="looks-h">What it looks like</h2>
@@ -234,89 +306,14 @@
     <p class="caption">Real replies from a test run of The Receipts, December 2026, word for word, taken while we wrote version 1.3. The airline is made up. Say &ldquo;receipts?&rdquo; in any kit.</p>
   </section>
 
-  <section aria-labelledby="door-h">
-    <h2 class="label" id="door-h">Kits &middot; four so far, on purpose</h2>
-    <p class="door">What&rsquo;s going on<span class="accent">?</span></p>
-    <ul class="answers">
-      <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span></a></li>
-      <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span></a></li>
-      <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span></a></li>
-      <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span></a></li>
-    </ul>
-
-    <article class="kit" id="the-receipts">
-      <h2>The Receipts</h2>
-      <p class="file"><a href="/the-receipts.md">the-receipts.md</a></p>
-      <p class="desc">
-        Their chatbot won&rsquo;t honor the refund policy. Their portal denies what
-        your plan covers. Test their AI against their own written rules, and leave
-        with dated evidence a regulator, lawyer, union or reporter can use.
-      </p>
-      <p class="meta">About 1&ndash;3 hours, across a few sittings. You leave with receipts.</p>
-      <div class="actions">
-        <button type="button" data-copy="/the-receipts.md">Copy kit</button>
-        <a href="/the-receipts.md" download>Download</a>
-        <a href="/the-receipts.md">Read it first</a>
-      </div>
-    </article>
-
-    <article class="kit" id="the-committee">
-      <h2>The Committee</h2>
-      <p class="file"><a href="/the-committee.md">the-committee.md</a></p>
-      <p class="desc">
-        They have a consultant. You have each other. A four-day week, schedules you
-        can live with, a union: map your workplace without naming anyone, practice
-        the hard conversations on made-up coworkers, and leave with a group ask or a
-        one-page brief for a real organizer.
-      </p>
-      <p class="meta">About 1&ndash;2 hours. It starts by asking what you&rsquo;re on, talks in code words if you want, and never asks for anyone&rsquo;s name.</p>
-      <div class="actions">
-        <button type="button" data-copy="/the-committee.md">Copy kit</button>
-        <a href="/the-committee.md" download>Download</a>
-        <a href="/the-committee.md">Read it first</a>
-      </div>
-    </article>
-
-    <article class="kit" id="the-council">
-      <h2>The Council</h2>
-      <p class="file"><a href="/the-council.md">the-council.md</a></p>
-      <p class="desc">
-        Take the offer or push back, sign or walk, speak up or wait. Five minds argue
-        it out, an empty chair speaks for whoever isn&rsquo;t in the room, and the
-        verdict comes with the dates to check it.
-      </p>
-      <p class="meta">About 30&ndash;45 minutes; a small council, about 15.</p>
-      <div class="actions">
-        <button type="button" data-copy="/the-council.md">Copy kit</button>
-        <a href="/the-council.md" download>Download</a>
-        <a href="/the-council.md">Read it first</a>
-      </div>
-    </article>
-
-    <article class="kit" id="the-seed">
-      <h2>The Seed</h2>
-      <p class="file"><a href="/the-seed.md">the-seed.md</a></p>
-      <p class="desc">
-        A kit that makes kits. Tell it what you&rsquo;re up against: the raise that
-        never comes, the schedule nobody will fix. It finds your leverage, says when
-        a file isn&rsquo;t the answer, and builds a kit you can hand on.
-      </p>
-      <p class="meta">About 30&ndash;60 minutes. You leave with a kit of your own.</p>
-      <div class="actions">
-        <button type="button" data-copy="/the-seed.md">Copy kit</button>
-        <a href="/the-seed.md" download>Download</a>
-        <a href="/the-seed.md">Read it first</a>
-      </div>
-    </article>
-  </section>
-
   <section aria-labelledby="run-h">
     <h2 class="label" id="run-h">Two ways to run a kit</h2>
     <p class="way">
-      <strong>In any AI chat</strong> (Claude.ai, ChatGPT, whatever you&rsquo;ve got):
-      <span class="how">press <em>Copy kit</em>, paste it into a new chat, and say
-      &ldquo;run it.&rdquo; It goes one step at a time, one question at a time. Save
-      what it gives you.</span>
+      <strong>In any AI chat</strong> (Claude, ChatGPT, whatever you&rsquo;ve got):
+      <span class="how">press <em>Copy kit</em>, paste it into a new chat, and send.
+      It goes one step at a time, one question at a time, and gives you a progress
+      card to paste back next time. Tested on Claude so far, not yet on ChatGPT or
+      the others.</span>
     </p>
     <p class="way">
       <strong>In Claude Code</strong>
@@ -342,13 +339,18 @@
       <li><b>A straight answer.</b> When a file won&rsquo;t fix it, it says so and
         points to who will. Crime, harassment, discrimination and mental-health
         crises go to real humans, always.</li>
-      <li><b>Nothing hidden.</b> Each kit carries a short note to the AI that runs it,
-        in an HTML comment near the top. Read it first. Your files stay with you;
-        your conversation goes wherever your AI tool normally sends it.</li>
+      <li><b>Nothing hidden.</b> Every instruction the AI follows is in the kit, in
+        plain English, including a short note to the AI near the top. Read it first.
+        Your files stay with you; your conversation goes wherever your AI tool
+        normally sends it.</li>
     </ul>
     <p class="norms">
       A few great kits beat fifty. And nobody gets targeted: aim at the policy, never
       at the person on the other end of the chat. They&rsquo;re probably a worker too.
+    </p>
+    <p class="norms">
+      We test every kit before we change it, and publish what failed:
+      <a href="/TESTING.md">the test results</a>.
     </p>
   </section>
 
@@ -368,8 +370,8 @@
     b.addEventListener('click', async () => {
       try {
         const t = cache[f] ?? await (await fetch(f)).text();
-        await navigator.clipboard.writeText(t);
-        b.textContent = 'Copied. Paste it into a new chat.';
+        await navigator.clipboard.writeText(t + '\n\nrun it');
+        b.textContent = 'Copied. Paste into a new chat and send.';
         setTimeout(() => { b.textContent = 'Copy kit'; }, 3000);
       } catch (e) {
         window.location.href = f;

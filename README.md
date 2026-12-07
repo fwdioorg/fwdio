@@ -7,10 +7,10 @@ putting software between people and their claims, their rent, their refunds and
 their jobs, and it gets cheaper for them to run every year. fwdio makes free kits
 for working people that turn the AI they already have into one that works for them.
 
-Each kit is one plain markdown file. Paste it into any AI chat and say **"run
-it,"** or drop it in a folder with Claude Code and say **"read this and run it."**
-Your files stay with you; the conversation goes wherever your AI tool normally
-sends it.
+Each kit is one plain markdown file. Paste it into any AI chat and send it with
+**"run it"**, or drop it in a folder with Claude Code and say **"read this and run
+it."** Tested on Claude so far, not yet on ChatGPT or others. Your files stay with
+you; the conversation goes wherever your AI tool normally sends it.
 
 Live at [fwdio.org](https://fwdio.org).
 
@@ -19,7 +19,7 @@ Live at [fwdio.org](https://fwdio.org).
 - [`the-receipts.md`](the-receipts.md) — for when a company's AI keeps telling you
   no. Tests their system against their own written rules, grades it blind, and
   leaves you with dated, quotable evidence a regulator, lawyer, union or reporter
-  can use. Replaces `policy-eval-kit.md`; the old URL redirects here.
+  can use.
 - [`the-committee.md`](the-committee.md) — for when something at work has to
   change and you can't change it alone: a four-day week, schedules you can live
   with, a union. It starts by asking what you're on, talks in code words if you
@@ -38,8 +38,7 @@ question at a time, with its pick marked ★ so you can answer with a letter. Sa
 **"your call"** to hand it the rest of a step, **"receipts?"** to see where
 everything it told you came from, and **"burn the notes"** to delete what it saved.
 When the wrong eyes could cost you, it asks what you're on first and talks in code
-words if you want. The Tasting Menu, a short-lived fifth kit, was folded into these
-house rules; its old link goes to the homepage.
+words if you want.
 
 How the kits are tested, what we found and what we haven't checked yet:
 [`TESTING.md`](TESTING.md).
