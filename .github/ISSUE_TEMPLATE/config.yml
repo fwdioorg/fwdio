@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Use a kit
+    url: https://fwdio.org
+    about: You don't need GitHub to use a kit. Copy one from fwdio.org and paste it into any AI chat.
+  - name: Before you paste anything private
+    url: https://fwdio.org/privacy
+    about: Turn off training and use a private chat. How, app by app.
+  - name: Report a security problem privately
+    url: https://github.com/fwdioorg/fwdio/security/advisories/new
+    about: A way to turn a kit against the person using it. Please don't post these in public.

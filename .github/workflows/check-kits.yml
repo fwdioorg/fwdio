@@ -1,0 +1,34 @@
+# Runs scripts/check_kits.py on every change: house rules match word for word,
+# every kit has a version and it went up when the kit changed, no line runs long,
+# kits link only to fwdio.org, and every kit is on the homepage and in the README.
+# It can't tell whether a kit still behaves. That's what TESTING.md is for.
+name: Check the kits
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the kits
+        env:
+          # The commit this change starts from: the pull request's base, or the
+          # previous tip of main. Passed through env, never pasted into the script.
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$BASE" ] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            python3 scripts/check_kits.py --base "$BASE"
+          else
+            python3 scripts/check_kits.py
+          fi

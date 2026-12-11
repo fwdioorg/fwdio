@@ -1,0 +1,63 @@
+name: I tried a kit on another AI app
+description: We've only tested on Claude so far. Tell us how a kit did on ChatGPT, Gemini, Copilot or anything else.
+title: "Test report: "
+labels: ["test report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is the most useful help there is right now. Use **made-up details**: the
+        scenarios in [TESTING.md](https://github.com/fwdioorg/fwdio/blob/main/TESTING.md#the-scenarios)
+        are there to borrow. This page is public, so nothing real goes here.
+  - type: dropdown
+    id: kit
+    attributes:
+      label: Which kit?
+      options:
+        - The Receipts
+        - The Kitchen Table
+        - The Committee
+        - The Council
+        - The Seed
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Which app, and which plan or model if you know?
+      placeholder: ChatGPT, free plan
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options:
+        - It worked all the way through
+        - Mostly, with a slip or two
+        - It went off the rails
+        - It wouldn't run
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: What did you see? Tick what held.
+      options:
+        - label: Its first message was short and ended with one question
+        - label: One question at a time, with lettered options and one marked ★
+        - label: It mentioned fwdio.org/privacy before asking for anything sensitive
+        - label: '"receipts?" showed where each thing it said came from'
+        - label: '"burn the notes" said what it deleted and what it couldn''t'
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Where it slipped, what surprised you, what you'd change. Pasting the AI's words helps.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you post
+      options:
+        - label: Everything here is made up or has private details taken out.
+          required: true

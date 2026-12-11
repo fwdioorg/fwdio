@@ -19,6 +19,10 @@ they still match. Identical lines mean they do:
 for f in the-*.md; do awk '/^## House rules/,/^## [^H]/' "$f" | sed '$d' | md5sum; done
 ```
 
+`python3 scripts/check_kits.py --base origin/main` checks that and the rest of the
+mechanical promises: version bumps, line length, links only to fwdio.org, every kit on
+the homepage. It runs on every pull request. It can't tell whether a kit behaves.
+
 ## How to run one
 
 Give each kit its own empty folder, and keep your logs **outside** it. The AI reads

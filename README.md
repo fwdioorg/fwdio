@@ -2,10 +2,15 @@
 
 > Fine. We'll do it ourselves.
 
+[![Check the kits](https://github.com/fwdioorg/fwdio/actions/workflows/check-kits.yml/badge.svg)](https://github.com/fwdioorg/fwdio/actions/workflows/check-kits.yml)
+
 **They have AI. Now so do you.** Insurers, landlords, lenders and employers keep
 putting software between people and their claims, their rent, their refunds and
 their jobs, and it gets cheaper for them to run every year. fwdio makes free kits
 for working people that turn the AI they already have into one that works for them.
+
+**Not a coder? You don't need anything here.** Go to [fwdio.org](https://fwdio.org),
+press **Copy kit** on the one that fits, paste it into your AI app and send **"run it"**.
 
 Each kit is one plain markdown file. Paste it into any AI chat and send it with
 **"run it"**, or drop it in a folder with Claude Code and say **"read this and run
@@ -14,8 +19,6 @@ you; the conversation goes wherever your AI tool normally sends it. Most apps ke
 chats for a while, and many train on them unless you switch that off:
 [fwdio.org/privacy](https://fwdio.org/privacy) shows how, app by app.
 
-Live at [fwdio.org](https://fwdio.org).
-
 ## Kits
 
 - [`the-receipts.md`](the-receipts.md) — for when a company's AI keeps telling you
@@ -23,11 +26,12 @@ Live at [fwdio.org](https://fwdio.org).
   reply side by side, dated, with a short note to send. If you want more, it tests
   their system against their own written rules, grades it blind, and leaves you with
   evidence a regulator, lawyer, union or reporter can use.
-- [`the-kitchen-table.md`](the-kitchen-table.md) — pull up a chair: for when the paperwork is winning: medical
-  bills, insurance letters, benefits renewals, forms, a parent's paperwork. It
-  finds the one that bites first, says what it wants in plain words and by when,
-  does the next step with you, then maps the whole pile and hands every date to
-  your phone. It never needs more than the last four digits of any number.
+- [`the-kitchen-table.md`](the-kitchen-table.md) — for when the paperwork is
+  winning: medical bills, insurance letters, benefits renewals, forms, a parent's
+  paperwork. Pull up a chair. It finds the one that bites first, says what it
+  wants in plain words and by when, does the next step with you, then maps the
+  whole pile and hands every date to your phone. It never needs more than the last
+  four digits of any number.
 - [`the-committee.md`](the-committee.md) — for when something at work has to
   change and you can't change it alone: a four-day week, schedules you can live
   with, a union. It starts by asking what you're on, talks in code words if you
@@ -50,6 +54,20 @@ words if you want.
 
 How the kits are tested, what we found and what we haven't checked yet:
 [`TESTING.md`](TESTING.md).
+
+## Help out
+
+The most useful thing right now: **run a kit on an AI app we haven't tested yet**
+(ChatGPT, Gemini, Copilot) with made-up details, and
+[tell us how it went](https://github.com/fwdioorg/fwdio/issues/new?template=2-test-report.yml).
+Also welcome: [a kit that slipped](https://github.com/fwdioorg/fwdio/issues/new?template=1-kit-slip.yml),
+[an idea for a kit](https://github.com/fwdioorg/fwdio/issues/new?template=3-kit-idea.yml),
+and fixes. [`CONTRIBUTING.md`](CONTRIBUTING.md) has the how. One rule above the rest:
+this repo is public, so never post real names, numbers or health details, yours or
+anyone's.
+
+Found a way to turn a kit against the person using it? Please report it privately:
+[`SECURITY.md`](SECURITY.md).
 
 ## Norms
 

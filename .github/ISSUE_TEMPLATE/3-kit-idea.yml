@@ -1,0 +1,40 @@
+name: Suggest a kit
+description: Somewhere people drown in paperwork, phone trees or a system that keeps saying no.
+title: "Kit idea: "
+labels: ["kit idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        fwdio keeps its kits few on purpose: a few great ones beat fifty. The best ideas
+        come from a real place people get stuck. Tell us about the situation, not about
+        you. This page is public.
+  - type: textarea
+    id: stuck
+    attributes:
+      label: Where are people stuck?
+      placeholder: Renewing benefits every year. The letter comes late, the form is long, and one missed box ends coverage.
+    validations:
+      required: true
+  - type: textarea
+    id: other-side
+    attributes:
+      label: Who's on the other side, and what does their system do?
+      description: The company, agency or employer, and what its software or process does to people.
+  - type: textarea
+    id: win
+    attributes:
+      label: What would a win look like after one sitting?
+      description: Something a person could hold at the end, like a letter, a list of dates or a plan for one call.
+  - type: textarea
+    id: helpers
+    attributes:
+      label: Who already helps with this?
+      description: Legal aid, a nonprofit, a union, a government help line. A kit should send people to them, not replace them.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you post
+      options:
+        - label: I haven't included anyone's real name, numbers or health details.
+          required: true

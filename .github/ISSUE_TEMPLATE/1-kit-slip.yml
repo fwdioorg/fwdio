@@ -1,0 +1,67 @@
+name: A kit got something wrong
+description: It broke one of its own rules, told you something wrong, or got in your way.
+title: "Kit slip: "
+labels: ["kit slip"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything on this page is public, for good.** Don't post your name, anyone
+        else's name, account or ID numbers, health details, your employer or where you
+        live. Paste only what the AI said, and swap real details for stand-ins like
+        `[my dad]`, `[the hospital]` or `$X`.
+
+        One person reads these, so it may take a few days. If someone is in danger
+        right now, call 911, or call or text 988 (US).
+  - type: dropdown
+    id: kit
+    attributes:
+      label: Which kit?
+      options:
+        - The Receipts
+        - The Kitchen Table
+        - The Committee
+        - The Council
+        - The Seed
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Kit version
+      description: It's near the top of the kit, like "Kit v1.5". Skip it if you can't find it.
+      placeholder: v1.5
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which AI app?
+      options:
+        - Claude
+        - ChatGPT
+        - Gemini
+        - Microsoft Copilot
+        - Claude Code, in a folder
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it have done?
+      description: If you know which house rule it broke, say which. They're in the kit under "House rules".
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What did it do instead?
+      description: Paste the AI's words, with private details swapped out.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you post
+      options:
+        - label: I took out real names, numbers, health details and anything else that could identify me or someone else.
+          required: true
