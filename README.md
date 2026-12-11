@@ -10,7 +10,9 @@ for working people that turn the AI they already have into one that works for th
 Each kit is one plain markdown file. Paste it into any AI chat and send it with
 **"run it"**, or drop it in a folder with Claude Code and say **"read this and run
 it."** Tested on Claude so far, not yet on ChatGPT or others. Your files stay with
-you; the conversation goes wherever your AI tool normally sends it.
+you; the conversation goes wherever your AI tool normally sends it. Most apps keep
+chats for a while, and many train on them unless you switch that off:
+[fwdio.org/privacy](https://fwdio.org/privacy) shows how, app by app.
 
 Live at [fwdio.org](https://fwdio.org).
 

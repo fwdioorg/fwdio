@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Before you paste — fwdio</title>
+<meta name="description" content="Most AI apps keep what you type, and some train on it. Three things to do before you paste a kit, and what each app does with your chats.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fwdio.org/privacy">
+<meta property="og:title" content="Before you paste: what AI apps do with your chats">
+<meta property="og:description" content="Three things to do before you paste a kit, and what each app does with your chats. Checked December 11, 2026.">
+<meta property="og:image" content="https://fwdio.org/og.png">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FCFCFA;
+    --ink: #1A1A18;
+    --pen: #2743C7;
+    --graphite: #6B6B66;
+    --rule: #E4E3DE;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #151513;
+      --ink: #ECEBE6;
+      --pen: #8FA3FF;
+      --graphite: #A3A29B;
+      --rule: #33332F;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { font-size: 16px; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 39rem; margin: 0 auto; padding: 4rem 1.5rem 4rem; }
+  .wordmark {
+    font-family: "Archivo Black", "Arial Black", sans-serif;
+    font-size: 1.6rem;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .accent { color: var(--pen); }
+  h1 {
+    margin-top: 2.5rem;
+    font-family: "Archivo Black", "Arial Black", sans-serif;
+    font-weight: 400;
+    font-size: clamp(1.9rem, 6vw, 2.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+  }
+  .checked { margin-top: 0.6rem; font-size: 0.85rem; color: var(--graphite); }
+  .intro { margin-top: 1.4rem; max-width: 34rem; }
+  .label {
+    color: var(--graphite);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  section { margin-top: 3.25rem; }
+  ol.steps { margin-top: 1.1rem; padding-left: 1.6rem; max-width: 34rem; }
+  ol.steps li + li { margin-top: 0.9rem; }
+  ol.steps li::marker { color: var(--pen); font-weight: 700; }
+  .apps { list-style: none; margin-top: 1.1rem; border-top: 1px solid var(--rule); max-width: 34rem; }
+  .apps li { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+  .apps h3 { font-family: "Archivo Black", "Arial Black", sans-serif; font-weight: 400; font-size: 1.15rem; line-height: 1.2; }
+  .apps p { margin-top: 0.4rem; font-size: 0.92rem; }
+  .apps .src { font-size: 0.8rem; color: var(--graphite); }
+  .apps .verdict { font-weight: 700; }
+  p.body { margin-top: 1rem; max-width: 34rem; }
+  a { color: var(--pen); text-underline-offset: 3px; }
+  .src a { color: inherit; }
+  footer { margin-top: 4rem; font-size: 0.88rem; color: var(--graphite); }
+  footer a { color: inherit; }
+  a:focus-visible { outline: 2px solid var(--pen); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main class="page">
+  <a class="wordmark" href="/">fwdio<span class="accent">.</span></a>
+
+  <h1>Before you paste<span class="accent">.</span></h1>
+  <p class="checked">Checked December 11, 2026. Settings change; we recheck and redate this page.</p>
+
+  <p class="intro">
+    A kit is just text. The chat you paste it into belongs to an AI company, and
+    most of them keep what you type. Many train their AI on it unless you switch
+    that off. Three things, about two minutes, in any app:
+  </p>
+
+  <ol class="steps">
+    <li><b>Turn off training.</b> Where to find it is below, app by app.</li>
+    <li><b>Use a private chat</b> for anything sensitive. Claude calls it incognito;
+      ChatGPT and Gemini call it Temporary Chat. Start the private chat first, then
+      paste the kit.</li>
+    <li><b>Leave out what it doesn&rsquo;t need.</b> Never paste a full Social
+      Security, Medicare, member or account number, or a password. The last four
+      digits, or a blank, will do. Cover numbers with your thumb before you
+      photograph a letter, and use initials for other people.</li>
+  </ol>
+
+  <section aria-labelledby="off-h">
+    <h2 class="label" id="off-h">Off doesn&rsquo;t mean deleted</h2>
+    <p class="body">
+      Even private chats are kept for a while: about 30 days at Claude and ChatGPT,
+      about two months at Gemini. And a court can order an AI company to keep chats
+      it would have deleted, or hand them over: in 2025 one did, in a lawsuit
+      against OpenAI (<a href="https://openai.com/index/response-to-nyt-data-demands/">OpenAI&rsquo;s account</a>).
+      Write as if a stranger might read it someday. The kits help: they never ask
+      for names, and they can talk in code words.
+    </p>
+  </section>
+
+  <section aria-labelledby="apps-h">
+    <h2 class="label" id="apps-h">App by app</h2>
+    <ul class="apps">
+      <li>
+        <h3>Claude</h3>
+        <p>Since late 2025 you choose whether your chats train Claude, and the
+          pop-up came set to &ldquo;on.&rdquo; Check it in Settings, under Privacy.
+          With training on, chats are kept up to five years; with it off, 30 days.
+          Incognito chats aren&rsquo;t used for training and are kept 30 days.</p>
+        <p class="src"><a href="https://www.anthropic.com/news/updates-to-our-consumer-terms">Anthropic</a> &middot;
+          <a href="https://support.claude.com/en/articles/12260368-using-incognito-chats">incognito chats</a></p>
+      </li>
+      <li>
+        <h3>ChatGPT</h3>
+        <p>Training is on unless you turn off &ldquo;Improve the model for
+          everyone&rdquo; in Settings, under Data controls. Even then, a thumbs up
+          or down can send that chat for training. Temporary Chat isn&rsquo;t used
+          for training and is kept up to 30 days. Without an account, the setting
+          is saved only in that browser.</p>
+        <p class="src"><a href="https://help.openai.com/en/articles/7730893-data-controls-faq">OpenAI</a></p>
+      </li>
+      <li>
+        <h3>Gemini</h3>
+        <p>Google is splitting chat history and AI training into two settings
+          (rolling out since November 16, 2026); turn AI training off. Temporary
+          Chat isn&rsquo;t used for training but is now kept about two months, up
+          from 72 hours. Some chats are read by human reviewers and kept up to three
+          years, even if you delete your history.</p>
+        <p class="src"><a href="https://support.google.com/gemini/answer/13594961">Google</a> &middot;
+          <a href="https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/">the November change</a></p>
+      </li>
+      <li>
+        <h3>Microsoft Copilot</h3>
+        <p>Microsoft says chats in the updated Copilot app (since August 2026)
+          aren&rsquo;t used to train its foundation models. Some of its older help
+          pages still say otherwise, so check yours.</p>
+        <p class="src"><a href="https://support.microsoft.com/en-au/privacy/microsoft-copilot/activity-history">Microsoft</a></p>
+      </li>
+      <li>
+        <h3>Meta AI</h3>
+        <p>In Facebook, Instagram, WhatsApp and Messenger. Since December 16, 2025,
+          Meta uses what you say to its AI to pick the ads and posts you see, with
+          no way to opt out in the US. <span class="verdict">Don&rsquo;t use it for
+          a kit.</span></p>
+        <p class="src"><a href="https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/">Meta</a></p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="work-h">
+    <h2 class="label" id="work-h">Organizing at work</h2>
+    <p class="body">
+      This is where it matters most. Your own phone and your own AI account, on
+      mobile data or home Wi-Fi: never a work device, a work account or work Wi-Fi.
+      Employers can often see what happens on all three. Then training off, a
+      private chat, and the kit&rsquo;s code words. Not Meta AI.
+    </p>
+  </section>
+
+  <footer>
+    <a href="/">&larr; Back to the kits</a> &middot; Free to copy under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+  </footer>
+</main>
+</body>
+</html>
