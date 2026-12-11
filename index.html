@@ -121,17 +121,8 @@
   .answers a span:first-of-type { flex: 1 1 14rem; }
   .answers a span:last-of-type { color: var(--pen); font-weight: 700; white-space: nowrap; }
   .answers a:hover span:first-of-type, .answers a:focus-visible span:first-of-type { text-decoration: underline; text-decoration-color: var(--pen); text-underline-offset: 3px; }
-  /* Time bars on one shared scale, 0 to 2.5 hours, labeled in words underneath.
-     Solid runs to the quickest it takes, faint to the longest. --lo and --hi are
-     percentages of the scale. The faint part mixes from --pen so it stays fainter
-     than the solid part in dark mode too. */
-  .answers .t {
-    flex-basis: 100%; height: 6px; border-radius: 3px;
-    --faint: color-mix(in srgb, var(--pen) 32%, transparent);
-    background: linear-gradient(to right, var(--pen) 0 var(--lo), var(--faint) var(--lo) var(--hi), transparent var(--hi));
-  }
-  .answers .t.open { background: linear-gradient(to right, var(--pen) 0 var(--lo), var(--faint) var(--lo), transparent 100%); }
-  .answers .tl { flex-basis: 100%; margin-top: -0.2rem; font-size: 0.78rem; color: var(--graphite); }
+  @media (max-width: 30rem) { .answers a span:first-of-type { flex-basis: 100%; } }
+  .answers .tl { flex-basis: 100%; margin-top: -0.1rem; font-size: 0.78rem; color: var(--graphite); }
   .axis-note { font-size: 0.8rem; color: var(--graphite); margin-top: 0.6rem; }
 
   .kit { margin-top: 2.75rem; }
@@ -219,11 +210,11 @@
     <h2 class="label" id="door-h">The kits</h2>
     <p class="door">What&rsquo;s going on<span class="accent">?</span></p>
     <ul class="answers">
-      <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span><i class="t" aria-hidden="true" style="--lo:6.67%;--hi:86.67%"></i><small class="tl">first receipt in about 10 min &middot; the full case, 1&ndash;2 h more</small></a></li>
-      <li><a href="#the-kitchen-table"><span>The paperwork is winning.</span><span>The Kitchen Table</span><i class="t open" aria-hidden="true" style="--lo:3.33%"></i><small class="tl">the paper that bites first in about 5 min &middot; the rest, a sitting at a time</small></a></li>
-      <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span><i class="t" aria-hidden="true" style="--lo:40%;--hi:80%"></i><small class="tl">1&ndash;2 hours</small></a></li>
-      <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span><i class="t" aria-hidden="true" style="--lo:10%;--hi:30%"></i><small class="tl">15&ndash;45 min</small></a></li>
-      <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span><i class="t" aria-hidden="true" style="--lo:20%;--hi:40%"></i><small class="tl">30&ndash;60 min</small></a></li>
+      <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span><small class="tl">first receipt in about 10 min &middot; the full case, 1&ndash;2 hours more</small></a></li>
+      <li><a href="#the-kitchen-table"><span>The paperwork is winning.</span><span>The Kitchen Table</span><small class="tl">the paper that bites first in about 5 min &middot; the rest, a sitting at a time</small></a></li>
+      <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span><small class="tl">1&ndash;2 hours</small></a></li>
+      <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span><small class="tl">15&ndash;45 min</small></a></li>
+      <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span><small class="tl">30&ndash;60 min</small></a></li>
     </ul>
     <p class="axis-note">You can stop after any step and pick up later.</p>
     <p class="before"><b>Before you paste anything private:</b> turn off training in
