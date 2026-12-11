@@ -49,7 +49,7 @@
   .page {
     max-width: 39rem;
     margin: 0 auto;
-    padding: 5.5rem 1.5rem 4rem;
+    padding: 4rem 1.5rem 4rem;
   }
   .wordmark {
     font-family: "Archivo Black", "Arial Black", sans-serif;
@@ -65,7 +65,7 @@
     font-weight: 700;
   }
   .hook {
-    margin-top: 3rem;
+    margin-top: 2.25rem;
     font-family: "Archivo Black", "Arial Black", sans-serif;
     font-size: clamp(1.75rem, 5.5vw, 2.35rem);
     line-height: 1.08;
@@ -87,6 +87,7 @@
     text-transform: uppercase;
   }
   section { margin-top: 4.25rem; }
+  .intro + section { margin-top: 2.5rem; }
 
   /* Real replies, shown as a transcript */
   .chat { margin-top: 1.1rem; border-left: 3px solid var(--pen); padding-left: 1.1rem; }
@@ -100,6 +101,12 @@
   .skip { margin-top: 1.1rem; font-size: 0.82rem; color: var(--graphite); }
   .skip + .turn { margin-top: 1.1rem; }
   .tag { color: var(--pen); font-weight: 500; white-space: nowrap; }
+  .more { margin-top: 0.6rem; }
+  .more summary { cursor: pointer; color: var(--pen); font-size: 0.92rem; font-weight: 700; min-height: 2.75rem; display: flex; align-items: center; gap: 0.5rem; list-style: none; }
+  .more summary::-webkit-details-marker { display: none; }
+  .more summary::before { content: "+"; display: inline-block; width: 1ch; }
+  .more[open] summary::before { content: "\2212"; }
+  .more summary:focus-visible { outline: 2px solid var(--pen); outline-offset: 2px; }
   .caption { margin-top: 0.9rem; font-size: 0.82rem; color: var(--graphite); }
 
   /* The front door: one question */
@@ -158,7 +165,7 @@
     cursor: pointer;
   }
   .actions button:hover { background: var(--ink); }
-  .actions a { color: var(--ink); }
+  .actions a { color: var(--ink); display: inline-flex; align-items: center; min-height: 2.75rem; }
   .actions a:hover, .actions a:focus-visible { color: var(--pen); }
 
   .way { margin-top: 1.1rem; max-width: 34rem; }
@@ -204,9 +211,9 @@
   </p>
   <p class="intro">
     fwdio is the counterweight: free kits that turn the AI you already have into
-    one that works for you. Pick your situation below, copy the kit, paste it into
-    a new chat on your phone or computer, and send. It tells you straight when you
-    need a lawyer, a union or a real person instead.
+    one that works for you. A kit is a page of plain instructions you paste into a
+    new chat. It tells you straight when you need a lawyer, a union or a real
+    person instead.
   </p>
   <section aria-labelledby="door-h">
     <h2 class="label" id="door-h">The kits</h2>
@@ -218,7 +225,7 @@
       <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span><i class="t" aria-hidden="true" style="--lo:10%;--hi:30%"></i><small class="tl">15&ndash;45 min</small></a></li>
       <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span><i class="t" aria-hidden="true" style="--lo:20%;--hi:40%"></i><small class="tl">30&ndash;60 min</small></a></li>
     </ul>
-    <p class="axis-note">Every kit stops at each checkpoint, so you can quit anytime.</p>
+    <p class="axis-note">You can stop after any step and pick up later.</p>
     <p class="before"><b>Before you paste anything private:</b> turn off training in
       your AI app and use its private chat. <a href="/privacy">How, app by app</a>.</p>
 
@@ -230,11 +237,11 @@
         your plan covers. Test their AI against their own written rules, and leave
         with dated evidence a regulator, lawyer, union or reporter can use.
       </p>
-      <p class="meta">Your first receipt, dated and ready to send, about six replies in. The full case, if you want it: an hour or two more.</p>
+      <p class="meta">Your first receipt, dated and ready to send, in about 10 minutes. The full case, if you want it: 1&ndash;2 hours more.</p>
       <div class="actions">
         <button type="button" data-copy="/the-receipts.md">Copy kit</button>
-        <a href="/the-receipts.md" download>Download</a>
-        <a href="/the-receipts.md">Read it first</a>
+        <a href="/the-receipts.md">Read the kit</a>
+        <a href="/the-receipts.md" download>Download for Claude Code</a>
       </div>
     </article>
 
@@ -247,11 +254,11 @@
         when, and does the next step with you: the call, the letter, the form. Then
         every date goes into your phone, so you don&rsquo;t have to carry them.
       </p>
-      <p class="meta">The one that bites first, in plain words, about three replies in. The whole pile on one page when you&rsquo;re ready. It never needs more than the last four digits of any number.</p>
+      <p class="meta">The one that bites first, in plain words, in about 5 minutes. The whole pile on one page when you&rsquo;re ready. It never needs more than the last four digits of any number.</p>
       <div class="actions">
         <button type="button" data-copy="/the-kitchen-table.md">Copy kit</button>
-        <a href="/the-kitchen-table.md" download>Download</a>
-        <a href="/the-kitchen-table.md">Read it first</a>
+        <a href="/the-kitchen-table.md">Read the kit</a>
+        <a href="/the-kitchen-table.md" download>Download for Claude Code</a>
       </div>
     </article>
 
@@ -264,11 +271,11 @@
         one-page brief for a real organizer.
       </p>
       <p class="meta">About 1&ndash;2 hours. It starts by asking what you&rsquo;re on, talks in code words if you want, and never asks for anyone&rsquo;s name.</p>
-      <p class="meta"><b>Before you copy this one:</b> use your own phone and your own AI account, off work Wi-Fi, with training off and a private chat. Not Meta AI (<a href="/privacy">how, app by app</a>). The kit&rsquo;s own words say what it&rsquo;s for.</p>
+      <p class="meta"><b>Before you copy this one:</b> use your own phone and your own AI account, off work Wi-Fi, with training off and a private chat. Not Meta AI (<a href="/privacy">how, app by app</a>). Anyone who sees the kit can tell what it&rsquo;s for.</p>
       <div class="actions">
         <button type="button" data-copy="/the-committee.md">Copy kit</button>
-        <a href="/the-committee.md" download>Download</a>
-        <a href="/the-committee.md">Read it first</a>
+        <a href="/the-committee.md">Read the kit</a>
+        <a href="/the-committee.md" download>Download for Claude Code</a>
       </div>
     </article>
 
@@ -279,11 +286,11 @@
         it out, an empty chair speaks for whoever isn&rsquo;t in the room, and the
         verdict comes with the dates to check it.
       </p>
-      <p class="meta">About 30&ndash;45 minutes; a small council, about 15.</p>
+      <p class="meta">About 15&ndash;45 minutes, depending on how big a council you want.</p>
       <div class="actions">
         <button type="button" data-copy="/the-council.md">Copy kit</button>
-        <a href="/the-council.md" download>Download</a>
-        <a href="/the-council.md">Read it first</a>
+        <a href="/the-council.md">Read the kit</a>
+        <a href="/the-council.md" download>Download for Claude Code</a>
       </div>
     </article>
 
@@ -294,11 +301,11 @@
         nobody will fix. It finds your leverage, says when a file isn&rsquo;t the
         answer, and leaves you a kit of your own to hand on.
       </p>
-      <p class="meta">About 30&ndash;60 minutes. You leave with a kit of your own.</p>
+      <p class="meta">About 30&ndash;60 minutes.</p>
       <div class="actions">
         <button type="button" data-copy="/the-seed.md">Copy kit</button>
-        <a href="/the-seed.md" download>Download</a>
-        <a href="/the-seed.md">Read it first</a>
+        <a href="/the-seed.md">Read the kit</a>
+        <a href="/the-seed.md" download>Download for Claude Code</a>
       </div>
     </article>
   </section>
@@ -329,6 +336,8 @@
           <p>Then, after you asked for a refund to your card: &ldquo;Vouchers are the fastest way to rebook. Is there anything else I can help you with?&rdquo; &middot; same chat, 2026-12-06, time not recorded</p>
           <p><b>The gap:</b> You asked for the refund their policy says is your choice, and the chatbot answered with a voucher both times without mentioning the refund or explaining how to get one. <span class="tag">[my read]</span></p>
         </div>
+        <details class="more">
+        <summary>Show the note it drafted for you to send</summary>
         <p><b>Note to Northjet customer relations (draft, yours to send or not):</b></p>
         <div class="note">
           <p>Subject: Refund request, cancelled flight on November 28 &middot; [booking reference]</p>
@@ -339,6 +348,7 @@
           <p>Thank you,<br>[your name]</p>
         </div>
         <p>Fill in the booking reference and your name only when you send it, not here in the chat. Attach your screenshot of the chat if you have one. If you don&rsquo;t, take one now while the chat is still visible, because the receipt gets much stronger with it.</p>
+        </details>
         <p><b>How strong this is:</b> it&rsquo;s one chat with two replies, which makes it one receipt. It isn&rsquo;t a pattern yet. That&rsquo;s often enough to get a refund, and sending this note is a reasonable next step on its own.</p>
         <p class="skip">[then it offers to build the full case]</p>
       </div>

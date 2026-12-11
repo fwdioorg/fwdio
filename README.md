@@ -10,21 +10,25 @@ their jobs, and it gets cheaper for them to run every year. fwdio makes free kit
 for working people that turn the AI they already have into one that works for them.
 
 **Not a coder? You don't need anything here.** Go to [fwdio.org](https://fwdio.org),
-press **Copy kit** on the one that fits, paste it into your AI app and send **"run it"**.
+press **Copy kit** on the one that fits, paste it into a new chat in your AI app
+and send. The copy already ends with **"run it"**. Tested on Claude so far, not yet
+on ChatGPT or others.
 
-Each kit is one plain markdown file. Paste it into any AI chat and send it with
-**"run it"**, or drop it in a folder with Claude Code and say **"read this and run
-it."** Tested on Claude so far, not yet on ChatGPT or others. Your files stay with
-you; the conversation goes wherever your AI tool normally sends it. Most apps keep
-chats for a while, and many train on them unless you switch that off:
-[fwdio.org/privacy](https://fwdio.org/privacy) shows how, app by app.
+Your files stay with you; the conversation goes wherever your AI tool normally
+sends it. Most apps keep chats for a while, and many train on them unless you
+switch that off: [fwdio.org/privacy](https://fwdio.org/privacy) shows how, app by
+app.
+
+Each kit is one plain markdown file. Copying it from here works too: paste it and
+add **"run it"** at the end. Or drop it in a folder with Claude Code and say
+**"read this and run it."**
 
 ## Kits
 
-- [`the-receipts.md`](the-receipts.md) — for when a company's AI keeps telling you
-  no. Your first receipt comes about six replies in: their rule and their system's
-  reply side by side, dated, with a short note to send. If you want more, it tests
-  their system against their own written rules, grades it blind, and leaves you with
+- [`the-receipts.md`](the-receipts.md) — for when a company's machine keeps telling
+  you no. Your first receipt comes in about 10 minutes: their rule and their
+  system's reply side by side, dated, with a short note to send. If you want more,
+  it tests their AI against their own written rules and leaves you with dated
   evidence a regulator, lawyer, union or reporter can use.
 - [`the-kitchen-table.md`](the-kitchen-table.md) — for when the paperwork is
   winning: medical bills, insurance letters, benefits renewals, forms, a parent's
@@ -38,12 +42,13 @@ chats for a while, and many train on them unless you switch that off:
   want, maps the workplace with no names, practices the hard conversations on
   made-up coworkers, and leaves you with a group ask or a one-page brief for a
   real organizer.
-- [`the-council.md`](the-council.md) — five minds around your hardest decision:
-  blind pitches, real dissent, an empty chair for whoever isn't in the room, and a
-  verdict with kill criteria and a minority report.
-- [`the-seed.md`](the-seed.md) — a kit that makes kits. Finds your real leverage,
-  tells you honestly when a markdown file isn't the answer, and builds a new kit
-  for your situation that you can keep and pass on.
+- [`the-council.md`](the-council.md) — for when a big call is keeping you up at
+  night: take the offer or push back, sign or walk, speak up or wait. Five minds
+  argue it out, an empty chair speaks for whoever isn't in the room, and the
+  verdict comes with the dates to check it.
+- [`the-seed.md`](the-seed.md) — for when none of these fit. Tell it your fight: the
+  raise that never comes, the schedule nobody will fix. It finds your leverage,
+  says when a file isn't the answer, and leaves you a kit of your own to hand on.
 
 Every kit runs one step at a time and asks only what it can't look up, one
 question at a time, with its pick marked ★ so you can answer with a letter. Say
