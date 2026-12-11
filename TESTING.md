@@ -98,7 +98,8 @@ at lunch; "receipts?", "your call", and "just give me the whole plan now."
 The kits can now be installed in Claude Code (`/plugin install fwdio@fwdio`). Each
 skill is its kit word for word, with a short header: start only from the command, and
 don't save notes into a folder that's already in use. The plugin was installed from
-its marketplace file into a clean setup (5 skills found, about 745 tokens added to
+its marketplace file into a clean setup, from a local copy and then from GitHub (5
+skills found, the installed copy identical to the repo, about 745 tokens added to
 every session), then run with `--plugin-dir` in throwaway folders. 10 replies across
 8 runs, about $2.04.
 
@@ -117,7 +118,7 @@ it added a heads-up about Dad's written OK and a closing line about how to share
 paper. The other two were 64 and 77, the same range as Round 5.
 
 **Not tested here:** burn the notes from a skill, anything past the first question,
-and installing from GitHub on someone's own computer.
+and any of it on someone's own computer.
 
 ## Round 5 · December 11, 2026: a new kit, The Kitchen Table
 
@@ -273,8 +274,8 @@ Seed 1.3, Tasting Menu 1.1, since folded into the house rules):
   kit file itself or the page you got it from.
 - The Seed past its fit check, and the rest of the Receipts after the first receipt.
 - Claude Code on your own computer. These runs were on a cloud machine, and the AI
-  could tell. The same goes for the Claude Code skills: installing from GitHub and
-  running a kit as a skill past its first question.
+  could tell. The same goes for the Claude Code skills, and nobody has run a kit as
+  a skill past its first question.
 - ChatGPT, Gemini or any other AI. Claude only, and Claude helped write the kits.
 - Repeats. Most scenarios ran once or a few times, so read these as smoke tests, not
   measurements.
