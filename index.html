@@ -150,6 +150,7 @@
   .way { margin-top: 1.1rem; max-width: 34rem; }
   .way .how { color: var(--graphite); font-size: 0.92rem; }
   .way a { color: var(--pen); }
+  .way code { font: inherit; color: var(--ink); white-space: nowrap; }
 
   .promises { list-style: none; margin-top: 1.1rem; max-width: 34rem; }
   .promises li + li { margin-top: 0.9rem; }
@@ -345,7 +346,10 @@
       for working with files on your computer, on a paid Claude plan):
       <span class="how">download a kit into an empty folder, start Claude Code
       there, and say &ldquo;read this and run it.&rdquo; Everything it makes stays
-      in that folder.</span>
+      in that folder. Or install all five once with
+      <code>/plugin marketplace add fwdioorg/fwdio</code> and then
+      <code>/plugin install fwdio@fwdio</code>, and start one with its command, like
+      <code>/fwdio:the-receipts</code>.</span>
     </p>
   </section>
 

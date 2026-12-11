@@ -153,6 +153,32 @@ def check_listed(files):
         print("ok  Every kit is on the homepage and in the README")
 
 
+def check_skills(files):
+    """The Claude Code skills are built from the kits and must match them."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build_skills
+
+    before = len(errors)
+    unlisted = sorted(f.name for f in files if f.name not in build_skills.KITS)
+    if unlisted:
+        fail(f"No Claude Code skill for {', '.join(unlisted)}. Add it to KITS in "
+             f"scripts/build_skills.py, then run python3 scripts/build_skills.py.")
+        return
+    stale = [str(path.relative_to(ROOT)) for path, content in build_skills.outputs().items()
+             if not path.exists() or path.read_text(encoding="utf-8") != content]
+    built = {ROOT / "skills" / build_skills.skill_name(k) for k in build_skills.KITS}
+    extra = sorted(str(d.relative_to(ROOT)) for d in (ROOT / "skills").glob("*")
+                   if d.is_dir() and d not in built)
+    if stale:
+        fail("The Claude Code skills don't match the kits: " + ", ".join(stale)
+             + ". Run python3 scripts/build_skills.py and commit what it writes.")
+    if extra:
+        fail("skills/ has folders no kit builds: " + ", ".join(extra)
+             + ". Delete them, or add their kit to scripts/build_skills.py.")
+    if len(errors) == before:
+        print("ok  The Claude Code skills match the kits, word for word")
+
+
 def git(*args):
     return subprocess.run(["git", "-C", str(ROOT), *args],
                           capture_output=True, text=True)
@@ -201,6 +227,7 @@ def main():
     check_line_length(files)
     check_links(files)
     check_listed(files)
+    check_skills(files)
     if args.base:
         check_bumps(files, args.base)
 

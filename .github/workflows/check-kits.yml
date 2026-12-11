@@ -1,6 +1,7 @@
 # Runs scripts/check_kits.py on every change: house rules match word for word,
 # every kit has a version and it went up when the kit changed, no line runs long,
-# kits link only to fwdio.org, and every kit is on the homepage and in the README.
+# kits link only to fwdio.org, every kit is on the homepage and in the README, and
+# the Claude Code skills in skills/ match the kits word for word.
 # It can't tell whether a kit still behaves. That's what TESTING.md is for.
 name: Check the kits
 

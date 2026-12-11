@@ -55,6 +55,25 @@ words if you want.
 How the kits are tested, what we found and what we haven't checked yet:
 [`TESTING.md`](TESTING.md).
 
+## Install them in Claude Code
+
+Type these in [Claude Code](https://claude.com/product/claude-code), once:
+
+```
+/plugin marketplace add fwdioorg/fwdio
+/plugin install fwdio@fwdio
+```
+
+Then start a kit with its command, and add what's going on after it if you like:
+`/fwdio:the-receipts`, `/fwdio:the-kitchen-table`, `/fwdio:the-committee`,
+`/fwdio:the-council` or `/fwdio:the-seed`. A kit starts only when you type its command,
+never on its own. If the folder you're in already holds other things, it offers to
+move to a fresh one first. For kit updates, run `claude plugin update fwdio@fwdio` in
+a terminal.
+
+Each skill in [`skills/`](skills) is its kit word for word, with a short header that
+handles the folder. They're built from the kit files, so change a kit, never a skill.
+
 ## Help out
 
 The most useful thing right now: **run a kit on an AI app we haven't tested yet**

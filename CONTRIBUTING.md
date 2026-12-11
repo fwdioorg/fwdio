@@ -47,16 +47,21 @@ A kit is plain English, and the AI running it can drift, so changes follow one r
 The house rules are the same in every kit, word for word. Change them everywhere at
 once or not at all.
 
-Before you open a pull request, run the check. It needs only Python 3:
+The kits are also Claude Code skills, built from the kit files. After you change a
+kit, rebuild them, then run the check. Both need only Python 3:
+
+```bash
+python3 scripts/build_skills.py
+```
 
 ```bash
 python3 scripts/check_kits.py --base origin/main
 ```
 
 It makes sure the house rules still match, each changed kit's version went up, no line
-is over 86 characters, kits link only to fwdio.org and every kit is on the homepage and
-in the README. The same check runs on every pull request. It can't tell whether a kit
-still *behaves*; only the tests can.
+is over 86 characters, kits link only to fwdio.org, every kit is on the homepage and
+in the README, and the skills match the kits word for word. The same check runs on
+every pull request. It can't tell whether a kit still *behaves*; only the tests can.
 
 **Writing a new kit?** Start with [`the-seed.md`](the-seed.md). It's a kit that makes
 kits, and it will tell you honestly if a markdown file isn't the answer.

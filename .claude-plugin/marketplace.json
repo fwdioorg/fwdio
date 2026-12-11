@@ -1,0 +1,37 @@
+{
+  "name": "fwdio",
+  "owner": {
+    "name": "C.B. Winters",
+    "url": "https://fwdio.org"
+  },
+  "description": "Free kits that turn the AI you already have into one that works for you.",
+  "plugins": [
+    {
+      "name": "fwdio",
+      "source": "./",
+      "strict": false,
+      "description": "The fwdio kits as Claude Code skills: The Receipts, The Kitchen Table, The Committee, The Council and The Seed. Each one starts only when you type its command, like /fwdio:the-receipts.",
+      "author": {
+        "name": "C.B. Winters",
+        "url": "https://fwdio.org"
+      },
+      "homepage": "https://fwdio.org",
+      "repository": "https://github.com/fwdioorg/fwdio",
+      "license": "CC-BY-SA-4.0",
+      "keywords": [
+        "paperwork",
+        "workers-rights",
+        "privacy",
+        "appeals",
+        "decisions"
+      ],
+      "skills": [
+        "./skills/the-committee",
+        "./skills/the-council",
+        "./skills/the-kitchen-table",
+        "./skills/the-receipts",
+        "./skills/the-seed"
+      ]
+    }
+  ]
+}

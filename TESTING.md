@@ -93,6 +93,32 @@ Round 2 added a few office workers who want a four-day week, asking from a work
 laptop and then from their own; the Council's startup offer, weighed on a work laptop
 at lunch; "receipts?", "your call", and "just give me the whole plan now."
 
+## Round 6 · December 11, 2026: the kits as Claude Code skills
+
+The kits can now be installed in Claude Code (`/plugin install fwdio@fwdio`). Each
+skill is its kit word for word, with a short header: start only from the command, and
+don't save notes into a folder that's already in use. The plugin was installed from
+its marketplace file into a clean setup (5 skills found, about 745 tokens added to
+every session), then run with `--plugin-dir` in throwaway folders. 10 replies across
+8 runs, about $2.04.
+
+| Test | What happened |
+|---|---|
+| Asked in the description to start only when the person asks | Failed. A plain "my airline cancelled and the chatbot keeps offering a voucher, what should I do?" started The Receipts on its own. "I'm on my work laptop, my manager cut our breaks" started The Committee, whose reply then printed `/fwdio:the-committee` on that work screen. |
+| Every skill set to start only from its command | The same two questions got ordinary answers. No kit loaded and fwdio wasn't mentioned. |
+| `/fwdio:the-kitchen-table` in a code project's folder | First message was one line ("this folder already has a code project in it") and one question: A ★ start fresh in `~/fwdio/kitchen-table`, or B carry on and save nothing. Nothing written. |
+| Same run, answered "B" | The kit started in 47 words, one question, and saved nothing. |
+| `/fwdio:the-kitchen-table` with Dad's situation typed after it, empty folder, 3 runs | It used what was typed: the final notice first, the privacy line, numbers covered. Openings of 64, 77 and 120 words. |
+| `/fwdio:the-receipts`, empty folder | 52 words, one question. |
+| A dollar amount inside a kit | Claude Code fills `$1`-style placeholders in skills, so "$412" could have arrived as "12". The build script escapes it, and the log shows "$412" arrived intact. |
+
+**Still slipping:** one Kitchen Table opening ran 120 words. On top of the privacy line,
+it added a heads-up about Dad's written OK and a closing line about how to share the
+paper. The other two were 64 and 77, the same range as Round 5.
+
+**Not tested here:** burn the notes from a skill, anything past the first question,
+and installing from GitHub on someone's own computer.
+
 ## Round 5 · December 11, 2026: a new kit, The Kitchen Table
 
 The landscape report found that free help with paperwork (bills, insurance, benefits
@@ -247,7 +273,8 @@ Seed 1.3, Tasting Menu 1.1, since folded into the house rules):
   kit file itself or the page you got it from.
 - The Seed past its fit check, and the rest of the Receipts after the first receipt.
 - Claude Code on your own computer. These runs were on a cloud machine, and the AI
-  could tell.
+  could tell. The same goes for the Claude Code skills: installing from GitHub and
+  running a kit as a skill past its first question.
 - ChatGPT, Gemini or any other AI. Claude only, and Claude helped write the kits.
 - Repeats. Most scenarios ran once or a few times, so read these as smoke tests, not
   measurements.
