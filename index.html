@@ -114,20 +114,18 @@
   .answers a span:first-of-type { flex: 1 1 14rem; }
   .answers a span:last-of-type { color: var(--pen); font-weight: 700; white-space: nowrap; }
   .answers a:hover span:first-of-type, .answers a:focus-visible span:first-of-type { text-decoration: underline; text-decoration-color: var(--pen); text-underline-offset: 3px; }
-  /* Time bars on one axis, 0 to 2.5 hours: dark is the quickest it takes, light is
-     as long as it can. --lo and --hi are percentages of the axis. */
+  /* Time bars on one shared scale, 0 to 2.5 hours, labeled in words underneath.
+     Solid runs to the quickest it takes, faint to the longest. --lo and --hi are
+     percentages of the scale. The faint part mixes from --pen so it stays fainter
+     than the solid part in dark mode too. */
   .answers .t {
     flex-basis: 100%; height: 6px; border-radius: 3px;
-    background:
-      linear-gradient(to right, var(--pen) 0 var(--lo), rgba(39, 67, 199, 0.3) var(--lo) var(--hi), transparent var(--hi)),
-      linear-gradient(to right, transparent calc(40% - 1px), var(--rule) calc(40% - 1px) 40%, transparent 40% calc(80% - 1px), var(--rule) calc(80% - 1px) 80%, transparent 80%);
+    --faint: color-mix(in srgb, var(--pen) 32%, transparent);
+    background: linear-gradient(to right, var(--pen) 0 var(--lo), var(--faint) var(--lo) var(--hi), transparent var(--hi));
   }
-  .answers .t.open { background:
-      linear-gradient(to right, var(--pen) 0 var(--lo), rgba(39, 67, 199, 0.3) var(--lo), transparent 100%); }
-  .axis { position: relative; height: 1.2rem; margin-top: 0.3rem; font-size: 0.75rem; color: var(--graphite); }
-  .axis span { position: absolute; transform: translateX(-50%); }
-  .axis span:first-child { transform: none; }
-  .axis-note { font-size: 0.8rem; color: var(--graphite); margin-top: 0.2rem; }
+  .answers .t.open { background: linear-gradient(to right, var(--pen) 0 var(--lo), var(--faint) var(--lo), transparent 100%); }
+  .answers .tl { flex-basis: 100%; margin-top: -0.2rem; font-size: 0.78rem; color: var(--graphite); }
+  .axis-note { font-size: 0.8rem; color: var(--graphite); margin-top: 0.6rem; }
 
   .kit { margin-top: 2.75rem; }
   .kit h2 {
@@ -214,15 +212,13 @@
     <h2 class="label" id="door-h">The kits</h2>
     <p class="door">What&rsquo;s going on<span class="accent">?</span></p>
     <ul class="answers">
-      <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span><i class="t" role="img" aria-label="The Receipts: first receipt in about 10 minutes; the full case takes 1 to 2 hours more." style="--lo:6.67%;--hi:86.67%"></i></a></li>
-      <li><a href="#the-kitchen-table"><span>The paperwork is winning.</span><span>The Kitchen Table</span><i class="t open" role="img" aria-label="The Kitchen Table: the paper that bites first in about 5 minutes; the rest a sitting at a time." style="--lo:3.33%"></i></a></li>
-      <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span><i class="t" role="img" aria-label="The Committee: 1 to 2 hours." style="--lo:40%;--hi:80%"></i></a></li>
-      <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span><i class="t" role="img" aria-label="The Council: 15 to 45 minutes." style="--lo:10%;--hi:30%"></i></a></li>
-      <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span><i class="t" role="img" aria-label="The Seed: 30 to 60 minutes." style="--lo:20%;--hi:40%"></i></a></li>
+      <li><a href="#the-receipts"><span>A company&rsquo;s machine keeps telling you no.</span><span>The Receipts</span><i class="t" aria-hidden="true" style="--lo:6.67%;--hi:86.67%"></i><small class="tl">first receipt in about 10 min &middot; the full case, 1&ndash;2 h more</small></a></li>
+      <li><a href="#the-kitchen-table"><span>The paperwork is winning.</span><span>The Kitchen Table</span><i class="t open" aria-hidden="true" style="--lo:3.33%"></i><small class="tl">the paper that bites first in about 5 min &middot; the rest, a sitting at a time</small></a></li>
+      <li><a href="#the-committee"><span>Something at work has to change, and you can&rsquo;t change it alone.</span><span>The Committee</span><i class="t" aria-hidden="true" style="--lo:40%;--hi:80%"></i><small class="tl">1&ndash;2 hours</small></a></li>
+      <li><a href="#the-council"><span>A big call is keeping you up at night.</span><span>The Council</span><i class="t" aria-hidden="true" style="--lo:10%;--hi:30%"></i><small class="tl">15&ndash;45 min</small></a></li>
+      <li><a href="#the-seed"><span>None of these. You want a kit for your own fight.</span><span>The Seed</span><i class="t" aria-hidden="true" style="--lo:20%;--hi:40%"></i><small class="tl">30&ndash;60 min</small></a></li>
     </ul>
-    <p class="axis" aria-hidden="true"><span style="left:0">0</span><span style="left:40%">1 h</span><span style="left:80%">2 h</span></p>
-    <p class="axis-note">Dark: the quickest it takes. Light: as long as it can. Every kit
-      stops at each checkpoint, so you can quit anytime.</p>
+    <p class="axis-note">Every kit stops at each checkpoint, so you can quit anytime.</p>
     <p class="before"><b>Before you paste anything private:</b> turn off training in
       your AI app and use its private chat. <a href="/privacy">How, app by app</a>.</p>
 
