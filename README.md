@@ -23,7 +23,7 @@ Live at [fwdio.org](https://fwdio.org).
   reply side by side, dated, with a short note to send. If you want more, it tests
   their system against their own written rules, grades it blind, and leaves you with
   evidence a regulator, lawyer, union or reporter can use.
-- [`the-pile.md`](the-pile.md) — for when the paperwork is winning: medical
+- [`the-kitchen-table.md`](the-kitchen-table.md) — pull up a chair: for when the paperwork is winning: medical
   bills, insurance letters, benefits renewals, forms, a parent's paperwork. It
   finds the one that bites first, says what it wants in plain words and by when,
   does the next step with you, then maps the whole pile and hands every date to

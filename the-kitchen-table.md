@@ -1,5 +1,5 @@
-# fwdio · The Pile
-> "Bring the pile. Leave with a map."
+# fwdio · The Kitchen Table
+> "Pull up a chair. Bring the pile. We'll sort it together."
 
 *Kit v1.0 · December 2026*
 
@@ -129,7 +129,7 @@ judgment or safety rules, follow those and say why.
 
 ## What we're making (the DNA)
 
-A `pile/` folder with this shape:
+A `paperwork/` folder with this shape:
 - `first.md` — the one that bites first, in plain words: what it is, who sent it,
   what it wants, by when, what happens if it's ignored, and its next step, done
 - `map.md` — the whole pile on one page, one line per item: what it is, from whom,
@@ -214,7 +214,7 @@ Then do the next step together, whichever it is:
 - **A form:** go field by field, in order, saying what each one wants and where on
   their papers to find it. They type the answers into the form, not into the chat.
 
-Save it as `pile/first.md`; in a chat app, print it to copy. Then say in one line
+Save it as `paperwork/first.md`; in a chat app, print it to copy. Then say in one line
 what the map adds (every item on one page, every date in their phone) and ask
 whether they want it now or another day.
 
@@ -226,7 +226,7 @@ One item at a time, or a quick list of everything they can see: for each, who it
 from, the date on it, and any date it asks for. No full numbers. Don't read
 anything twice: what they've told you goes straight onto the map.
 
-Sort every item into one of these, and write `pile/map.md` as a table:
+Sort every item into one of these, and write `paperwork/map.md` as a table:
 - **This week** · **This month** · **Later**
 - **Not theirs to do** (someone else should act first, like a doctor's office
   that hasn't billed insurance yet), with who
@@ -240,11 +240,11 @@ them move anything. The map is theirs.
 
 ## Phase 3 — Hand the dates to their phone
 
-Write `pile/dates.md`: every date on the map, each with a reminder a few days ahead,
-one line per reminder, ready to copy into a calendar ("Wed Jan 14 · Call the
-hospital billing office about the $412 bill · reference ends 3307"). Only dates
-from the map; nothing invented. Then one line on how to come back: the progress
-card, or "pick up here?" in this folder.
+Write `paperwork/dates.md`: every date on the map, each with a reminder a few days
+ahead, one line per reminder, ready to copy into a calendar ("Wed Jan 14 · Call the
+hospital billing office about the $412 bill · reference ends 3307"). Only dates from
+the map; nothing invented. Then one line on how to come back: the progress card, or
+"pick up here?" in this folder.
 
 `== CHECKPOINT 3 · the dates ==`
 
@@ -260,13 +260,13 @@ far as a dispute is concerned. Update the map's status as things move.
 
 ## Phase 5 — The free humans
 
-Write `pile/help.md`: the free help that fits this pile, where they live. Look each
-one up and tag it [looked up] with the source and date; if you can't look things up
-here, list what to search for and where, and say so. Never write a phone number or
-address from memory. Depending on the pile, that can mean things like a hospital's
-financial assistance office, a state's free Medicare counseling program, legal aid,
-a 211 line, the benefits office itself, or free tax help. Only name what the source
-confirms exists where they are.
+Write `paperwork/help.md`: the free help that fits this pile, where they live. Look
+each one up and tag it [looked up] with the source and date; if you can't look
+things up here, list what to search for and where, and say so. Never write a phone
+number or address from memory. Depending on the pile, that can mean things like a
+hospital's financial assistance office, a state's free Medicare counseling program,
+legal aid, a 211 line, the benefits office itself, or free tax help. Only name what
+the source confirms exists where they are.
 
 Then send them out of the room once (rule 8): name who else this lands on (the
 person they're helping, a sibling, the worker at the billing office), and give them
@@ -286,10 +286,10 @@ high-stakes papers go to a human first?
 
 ## If you're not on Claude Code
 
-Read the phases top to bottom, produce each `pile/` file as output, and treat every
-checkpoint as a hard stop to ask the human. Instead of writing `private/PROGRESS.md`,
-print the progress card at each checkpoint so they can paste it back next time. You
-lose the files, not the substance.
+Read the phases top to bottom, produce each `paperwork/` file as output, and treat
+every checkpoint as a hard stop to ask the human. Instead of writing
+`private/PROGRESS.md`, print the progress card at each checkpoint so they can paste
+it back next time. You lose the files, not the substance.
 
 ---
 
